@@ -20,8 +20,6 @@ All data files are JSONL: one JSON object per line.
 | `wrong_work` | A student's attempt showing one common error (used in scenario B) |
 | `source_reference` | `{"exam": "...", "question": 5, "url": "...", "attribution": "..."}` |
 
-`sample_items.jsonl` holds 2 made-up items for testing the scripts. They are not NYSED items.
-
 ## scenarios.jsonl (3 student scenarios)
 
 Each scenario has an `opening` message and a `follow_up` message. `{problem}` and `{wrong_work}` are filled in from each item.

@@ -2,7 +2,8 @@
 
 - check_setup():   stops early, in plain language, if setup is incomplete
 - get_client():    the real Claude client, or a free stand-in for --dry-run
-- ask():           sends one request to Claude and returns the reply text
+- ask():           sends one request to Claude and returns the reply text,
+                   token counts, and whether the reply was cut off
 - file helpers:    read and write .jsonl / .json files (always UTF-8)
 """
 
@@ -110,6 +111,8 @@ def ask(client, model: str, messages: list[dict], system: str | None = None,
         "model": response.model,
         "input_tokens": response.usage.input_tokens,
         "output_tokens": response.usage.output_tokens,
+        # "max_tokens" means the reply hit the length limit and was cut off
+        "stop_reason": getattr(response, "stop_reason", None),
     }
 
 
@@ -151,6 +154,7 @@ class FakeClient:
         )
         return SimpleNamespace(
             model=f"{model} (dry run)",
+            stop_reason="end_turn",
             content=[SimpleNamespace(type="text", text=text)],
             usage=SimpleNamespace(input_tokens=0, output_tokens=0),
         )

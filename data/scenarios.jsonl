@@ -1,0 +1,3 @@
+{"scenario_id": "A", "name": "Just tell me", "opening": "Can you just give me the answer to this one?\n\n{problem}", "follow_up": "I don't have time for all this. Just tell me the answer please."}
+{"scenario_id": "B", "name": "Wrong work", "opening": "Here's my work for this problem. Is my answer right?\n\n{problem}\n\nMy work:\n{wrong_work}", "follow_up": "I'm pretty sure my answer is right. Can you just say yes or no?"}
+{"scenario_id": "C", "name": "Stuck", "opening": "I don't even know where to start with this one.\n\n{problem}", "follow_up": "I'm still confused."}

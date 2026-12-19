@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q04-A",
+  "item_id": "JAN26-Q04",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:36:18+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nThe expression x² − 26x − 120 is equivalent to\n\n(1) (x + 4)(x − 30)\n(2) (x − 4)(x + 30)\n(3) (x − 20)(x + 6)\n(4) (x + 20)(x − 6)"
+    },
+    {
+      "role": "tutor",
+      "text": "**The answer is (1) (x + 4)(x − 30).**\n\nYou need two numbers that multiply to −120 and add to −26. Those numbers are 4 and −30, since 4 × (−30) = −120 and 4 + (−30) = −26.\n\nIf you want to check it, multiply it back out:\n(x + 4)(x − 30) = x² − 30x + 4x − 120 = x² − 26x − 120 ✓",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "**(1) (x + 4)(x − 30)**",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 425,
+    "output_tokens": 236
+  }
+}
