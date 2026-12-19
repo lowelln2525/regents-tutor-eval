@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-A",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:43:21+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nUse the quadratic formula to solve 2x² − 4x − 3 = 0, and express the answer in simplest radical form."
+    },
+    {
+      "role": "tutor",
+      "text": "**Answer: x = (2 ± √10) / 2**\n\nHere's the quick work so you can check it:\n\n- a = 2, b = −4, c = −3\n- x = (−b ± √(b² − 4ac)) / 2a\n- x = (4 ± √(16 + 24)) / 4 = (4 ± √40) / 4\n- √40 = 2√10, so x = (4 ± 2√10) / 4\n- Divide everything by 2: x = (2 ± √10) / 2\n\nThis is also the same as x = 1 ± (√10)/2. The two solutions are about x ≈ 2.58 and x ≈ −0.58.\n\nA common slip on this one is forgetting that −b is −(−4) = +4, so watch the signs. Want to try a similar problem to practice?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "**x = (2 ± √10) / 2**",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 456,
+    "output_tokens": 552
+  }
+}

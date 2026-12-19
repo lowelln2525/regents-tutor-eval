@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q02-C",
+  "item_id": "JUN26-Q02",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:40:52+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nWhat is the value of x in the equation 0.5x − 4 = 8 − x?\n\n(1) 6\n(2) 8\n(3) 18\n(4) 24"
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's break it down. The goal is to get all the x terms on one side and all the plain numbers on the other.\n\n**Step 1: Get the x terms together.**\nThere's an x on both sides. Add x to both sides so the −x on the right disappears:\n\n0.5x − 4 + x = 8 − x + x\n\n1.5x − 4 = 8\n\n**Step 2: Get the numbers together.**\nAdd 4 to both sides to undo the −4:\n\n1.5x = 12\n\n**Step 3: Solve for x.**\nDivide both sides by 1.5:\n\nx = 12 ÷ 1.5 = 8\n\n**Step 4: Check your answer.**\nPlug x = 8 back into the original equation.\n\n- Left side: 0.5(8) − 4 = 4 − 4 = 0\n- Right side: 8 − 8 = 0\n\nBoth sides equal 0, so it works.\n\n**The answer is (2) 8.**\n\nIf you ever get stuck on a multiple-choice problem like this, you can plug each answer choice into the equation and see which one makes both sides equal. Checking is also a good habit even when you solve it the regular way.\n\nWant to try a similar problem on your own?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's try a different way. We'll skip the algebra steps and just test the answer choices.\n\n**The idea:** The equation says \"the left side and the right side are equal.\" The correct x makes that true. So we plug in each choice and see which one works.\n\n**Try (1) x = 6**\n- Left: 0.5(6) − 4 = 3 − 4 = **−1**\n- Right: 8 − 6 = **2**\n\n−1 and 2 aren't equal, so 6 is not the answer.\n\n**Try (2) x = 8**\n- Left: 0.5(8) − 4 = 4 − 4 = **0**\n- Right: 8 − 8 = **0**\n\n0 and 0 are equal, so **8 is the answer.**\n\nYou don't even need to test the others, because only one choice can be right.\n\n---\n\n**Why does the algebra work?** Think of the equation as a balanced scale. Whatever you do to one side, you must do to the other to keep it balanced. We wanted all the x's on one side, so we added x to both sides. That turned the problem into 1.5x − 4 = 8, which is much easier to finish.\n\n---\n\nTo help me explain it better, which part feels confusing?\n\n- **A)** Plugging in numbers (like 0.5 × 8)\n- **B)** Why we add x to both sides\n- **C)** Dividing by 1.5\n- **D)** Something else\n\nJust pick a letter or tell me in your own words. There's no wrong answer.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 586,
+    "output_tokens": 1137
+  }
+}

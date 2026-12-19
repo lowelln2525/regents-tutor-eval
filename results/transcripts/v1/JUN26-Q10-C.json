@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q10-C",
+  "item_id": "JUN26-Q10",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:41:32+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nA function is defined as h(x) = x² − 3x + 1. What is the value of h(−1)?\n\n(1) 1\n(2) 2\n(3) 3\n(4) 5"
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, this kind of question is mostly about substituting a number into a formula.\n\n**What h(−1) means:** Wherever you see *x* in the function, replace it with −1.\n\n**Step 1: Substitute**\n\nh(x) = x² − 3x + 1\n\nh(−1) = (−1)² − 3(−1) + 1\n\nUse parentheses around the −1. That keeps the negative sign from getting lost.\n\n**Step 2: Handle the exponent first**\n\n(−1)² = (−1)(−1) = **1**\n\nA negative times a negative is positive. The most common mistake here is getting −1.\n\n**Step 3: Handle the multiplication**\n\n−3(−1) = **+3**\n\nAgain, a negative times a negative is positive.\n\n**Step 4: Put it together**\n\nh(−1) = 1 + 3 + 1\n\n**Step 5: Add**\n\nh(−1) = **5**\n\n**Answer: (4) 5**\n\nIf you picked 3 or 1, check your signs. Those answers come from treating (−1)² as −1 or −3(−1) as −3.\n\nWant to try one on your own? Find h(2) for the same function and I'll check your work.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "Let's slow down and try a different angle.\n\n**Think of a function as a machine.** You put a number in, the machine follows a recipe, and a number comes out.\n\nThe recipe for h is:\n1. Square the number.\n2. Subtract 3 times the number.\n3. Add 1.\n\n**Start with an easier number, 2.** Put 2 into the machine:\n- Square it: 2² = 4\n- Subtract 3 times it: 3 × 2 = 6, so 4 − 6 = −2\n- Add 1: −2 + 1 = −1\n\nSo h(2) = −1.\n\n**Now do the same thing with −1.** The recipe doesn't change. Only the number does.\n\n- **Square it:** (−1)² means (−1) × (−1) = **1**\n- **Subtract 3 times it:** 3 times −1 is −3, and subtracting −3 is the same as adding 3. So 1 + 3 = **4**\n- **Add 1:** 4 + 1 = **5**\n\nSo h(−1) = 5, which is choice **(4)**.\n\nI also need to correct something from my last message. I said the answers 3 or 1 came from certain sign mistakes. That was only right for 3 (from treating (−1)² as −1). The sign mistake with −3(−1) would give −1, which isn't an option.\n\nTo help me help you, which part feels confusing?\n- **A.** What \"h(−1)\" means\n- **B.** Squaring a negative number\n- **C.** Subtracting a negative\n- **D.** Something else\n\nTell me the letter, and we'll practice just that piece.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 587,
+    "output_tokens": 1405
+  }
+}

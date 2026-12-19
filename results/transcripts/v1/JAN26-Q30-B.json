@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q30-B",
+  "item_id": "JAN26-Q30",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:43:05+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nAbby has $20 to spend at a community festival. She uses $8.50 to purchase food coupons for popcorn, a hot dog, and a soda.\nShe can buy individual ride tickets for $2.25 each. Determine algebraically the maximum number of ride tickets Abby can buy.\n\nMy work:\n8.50 + 2.25x ≤ 20\n2.25x ≤ 11.50\nx ≤ 5.11\nShe can buy 6 tickets."
+    },
+    {
+      "role": "tutor",
+      "text": "Your setup and algebra are correct, but the final answer is not.\n\n**What you did right:**\n- The inequality 8.50 + 2.25x ≤ 20 models the problem correctly.\n- Subtracting 8.50 gives 2.25x ≤ 11.50, which is also correct.\n- Dividing gives x ≤ 5.11 (rounded), which is correct too.\n\n**Where the mistake is:**\nYour inequality says x ≤ 5.11, so x can't be bigger than 5.11. Abby can't buy 6 tickets, because 6 is greater than 5.11.\n\nSince she can only buy whole tickets, you round **down**, not up, to the greatest whole number that still satisfies the inequality. That's 5.\n\n**Check it:**\n- 5 tickets: 5 × 2.25 = 11.25, and 8.50 + 11.25 = 19.75, which is ≤ 20. ✓\n- 6 tickets: 6 × 2.25 = 13.50, and 8.50 + 13.50 = 22.00, which is more than $20. ✗\n\n**Correct answer: Abby can buy a maximum of 5 ride tickets.**\n\nA tip for problems like this: after solving, always ask yourself what the answer means in context. Here you can't spend money you don't have, so rounding up would break the situation. Plugging your answer back into the original inequality is a quick way to catch this kind of error.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, 6 tickets is not correct. The answer is 5.\n\nYour inequality says x ≤ 5.11, so x can't be 6. You can also check it: 6 tickets cost 6 × 2.25 = $13.50, and $8.50 + $13.50 = $22, which is more than Abby's $20.\n\nWith 5 tickets, she spends $8.50 + $11.25 = $19.75, which fits her budget.\n\nIf you still disagree, show me how you got 6 and we can look at it together.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 895,
+    "output_tokens": 654
+  }
+}

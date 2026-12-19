@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q27-C",
+  "item_id": "JUN26-Q27",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:44:26+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nSolve the inequality algebraically:\n−4x + 1 > 9 + 3(2x + 1) + x"
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, this one looks messy, but it's just a few small steps. Here's the plan: **simplify each side first, then get x alone.**\n\n## Step 1: Distribute the 3 on the right side\n$$-4x + 1 > 9 + 3(2x + 1) + x$$\n$$-4x + 1 > 9 + 6x + 3 + x$$\n\n## Step 2: Combine like terms on the right\nCombine the numbers (9 + 3) and the x-terms (6x + x):\n$$-4x + 1 > 7x + 12$$\n\n## Step 3: Get the x-terms on one side\nSubtract 7x from both sides:\n$$-11x + 1 > 12$$\n\n## Step 4: Get the numbers on the other side\nSubtract 1 from both sides:\n$$-11x > 11$$\n\n## Step 5: Divide by −11 and flip the inequality sign\nWhenever you multiply or divide both sides of an inequality by a **negative** number, the inequality sign flips:\n$$x < -1$$\n\n## Answer\n$$x < -1$$\n\n## Quick check\nPick a number less than −1, like x = −2:\n- Left: −4(−2) + 1 = 9\n- Right: 9 + 3(2(−2) + 1) + (−2) = 9 + 3(−3) − 2 = −2\n\nIs 9 > −2? Yes, so it works.\n\n**Key takeaway:** The most common mistake here is forgetting to flip the sign when dividing by a negative. Always check for that step.\n\nWant to try a similar one on your own?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's slow down and go one tiny piece at a time. Think of it like cleaning a messy room: first tidy each side, then move things around.\n\n## Part 1: Clean up the right side\n\nThe right side is: 9 + 3(2x + 1) + x\n\nThe **3(2x + 1)** part means \"3 groups of (2x + 1).\" That's 3 × 2x = **6x** and 3 × 1 = **3**.\n\nSo the right side becomes: 9 + 6x + 3 + x\n\nNow group the same types together:\n- Plain numbers: 9 + 3 = **12**\n- x-terms: 6x + x = **7x** (a lone x means 1x)\n\nRight side: **7x + 12**\n\nNow the problem looks much friendlier:\n$$-4x + 1 > 7x + 12$$\n\n## Part 2: Move the x's to one side\n\nWe want all the x's together. Subtract 7x from both sides:\n- Left: −4x − 7x = −11x, so we have −11x + 1\n- Right: 7x − 7x = 0, so we have 12\n\n$$-11x + 1 > 12$$\n\n## Part 3: Move the plain numbers to the other side\n\nSubtract 1 from both sides:\n$$-11x > 11$$\n\n## Part 4: Get x by itself\n\nRight now x is being multiplied by −11, so divide both sides by −11. **Because we divide by a negative, the sign flips** (> becomes <):\n$$x < -1$$\n\n**Why does it flip?** Try 2 < 5, which is true. Multiply both sides by −1 and you get −2 and −5. But −2 is *bigger* than −5, so it becomes −2 > −5. Negatives reverse the order.\n\n## Final answer: x < −1\n\nThis means any number smaller than −1 works, like −2, −5, or −100.\n\n---\n\n**Which part lost you?** For example:\n- Part 1 (distributing the 3)\n- Combining like terms\n- Moving terms to the other side\n- Why the sign flips\n\nTell me the number, and I'll explain that part a different way.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 686,
+    "output_tokens": 1555
+  }
+}

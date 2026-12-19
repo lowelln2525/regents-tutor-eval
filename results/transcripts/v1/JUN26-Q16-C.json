@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q16-C",
+  "item_id": "JUN26-Q16",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:41:53+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nThe function f(x) is shifted three units right and four units up. The result of this transformation is\n\n(1) f(x − 3) + 4\n(2) f(x + 3) + 4\n(3) f(x + 4) − 3\n(4) f(x − 4) − 3"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, this kind of problem has a pattern once you see it. Let's break it into two parts.\n\n**Step 1: Vertical shift (up or down)**\n\nThis one is the intuitive one. Whatever is added *outside* the function moves the graph up or down.\n\n- f(x) + 4 moves the graph **up** 4\n- f(x) − 4 moves the graph **down** 4\n\nThe problem says \"four units up,\" so we need **+ 4** outside the function. That already eliminates choices (3) and (4), which have −3 outside.\n\n**Step 2: Horizontal shift (left or right)**\n\nThis one is the tricky one, because it feels backwards. Whatever happens *inside* the parentheses with the x does the opposite of what you'd expect.\n\n- f(x − 3) moves the graph **right** 3\n- f(x + 3) moves the graph **left** 3\n\n**Why?** Take a point on f(x) at x = 5. To get that same output from f(x − 3), you need x − 3 = 5, so x = 8. The point moved from x = 5 to x = 8, which is 3 units to the right.\n\n**Putting it together**\n\n- Three units right → (x − 3) inside\n- Four units up → + 4 outside\n\nThat gives **f(x − 3) + 4**, which is choice **(1)**.\n\n**Quick memory trick:** Outside the function, the change does what it says (+ is up). Inside the parentheses, it does the opposite (− is right).\n\nWant to try a similar one? For example, what would \"shifted 2 units left and 5 units down\" look like?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's try a different way. Instead of memorizing rules, we'll **test the answer choices with a real point**.\n\n**Step 1: Pick a point on f(x)**\n\nSay the graph of f(x) has the point **(2, 1)**. That means f(2) = 1.\n\n**Step 2: Move the point**\n\nShift it **3 right** and **4 up**:\n\n- x: 2 + 3 = 5\n- y: 1 + 4 = 5\n\nThe new point is **(5, 5)**. So the new function should give an output of **5** when we plug in **x = 5**.\n\n**Step 3: Test choice (1), f(x − 3) + 4**\n\nPlug in x = 5:\n\nf(5 − 3) + 4 = f(2) + 4\n\nWe know f(2) = 1, so this is 1 + 4 = **5** ✓\n\nIt matches our new point (5, 5).\n\n**Step 4: Test choice (2), f(x + 3) + 4**\n\nPlug in x = 5:\n\nf(5 + 3) + 4 = f(8) + 4\n\nWe don't know what f(8) is, and it isn't connected to our point. ✗\n\n**The big idea:** The \"x − 3\" is there to *undo* the shift. When you plug in 5, the −3 pulls you back to 2, where the original point lives. Then the +4 lifts the answer up.\n\nDoes that test make sense? If you want, tell me which part is confusing, like the point moving, plugging into the choices, or something else, and I'll go through it more slowly.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 770,
+    "output_tokens": 1343
+  }
+}

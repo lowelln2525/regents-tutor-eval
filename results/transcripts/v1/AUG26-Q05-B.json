@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q05-B",
+  "item_id": "AUG26-Q05",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:42:03+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nDave bought a new car for $29,500. As soon as he drove it off the car lot, it began to depreciate in value. He was told that the car’s value would continue to decline at an average yearly rate of 17.5% for the first 5 years.\nThe function V(t) represents the value of Dave’s car in t years, where t ≤ 5. Which function correctly models this situation?\n\n(1) V(t) = 29,500(1 + 1.75)^t\n(2) V(t) = 29,500(1 − 1.75)^t\n(3) V(t) = 29,500(1 + 0.175)^t\n(4) V(t) = 29,500(1 − 0.175)^t\n\nMy work:\n17.5% is 0.175.\nV(t) = 29,500(1 + 0.175)^t\nMy answer is (3)."
+    },
+    {
+      "role": "tutor",
+      "text": "Your work has one good step and one mistake.\n\n**What you did right:** You correctly converted 17.5% to 0.175. Many students slip on that step, so nice job.\n\n**Where it went wrong:** The problem says the car's value *declines* (depreciates) by 17.5% each year. A decline means the value gets smaller, so you should subtract the rate, not add it.\n\n- Growth: V(t) = P(1 + r)^t\n- Decay: V(t) = P(1 − r)^t\n\nYou used the growth form, which would make the car's value *increase* by 17.5% each year.\n\n**Correct setup:**\n- Starting value: 29,500\n- Rate: r = 0.175\n- Decay, so use (1 − r) = (1 − 0.175)\n\nV(t) = 29,500(1 − 0.175)^t\n\n**The correct answer is (4).**\n\n**Quick check:** After 1 year, the car should be worth less than $29,500.\n- Choice (4): 29,500(0.825) = $24,337.50, which is less, as it should be.\n- Choice (3): 29,500(1.175) = $34,662.50, which is more, so it can't be right.\n\n**Tip:** Before choosing between growth and decay, ask yourself whether the quantity is getting bigger or smaller. Words like *depreciate*, *decline*, *decrease*, and *decay* mean you use (1 − r).",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, (3) isn't right. The correct answer is (4).\n\nThe car is *losing* value, so the rate gets subtracted: (1 − 0.175), not (1 + 0.175). With (3), the car would be worth $34,662.50 after one year, which is more than Dave paid.\n\nIf you'd like, show me why you think (3) works and I'll look at your reasoning with you.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1095,
+    "output_tokens": 602
+  }
+}

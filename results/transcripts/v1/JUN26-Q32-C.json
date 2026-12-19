@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q32-C",
+  "item_id": "JUN26-Q32",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:44:49+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nSolve the following system of equations algebraically for all values of x and y.\ny = −2x + 3\ny = x² − 5x + 3"
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, this kind of system has a simple starting move.\n\n## Step 1: Set the two expressions for y equal\n\nBoth equations say \"y = something,\" so those somethings must be equal to each other:\n\n$$-2x + 3 = x^2 - 5x + 3$$\n\n## Step 2: Move everything to one side\n\nSubtract the left side from both sides, so that one side is 0:\n\n$$0 = x^2 - 5x + 2x + 3 - 3$$\n\n$$0 = x^2 - 3x$$\n\n## Step 3: Factor\n\nBoth terms have an x:\n\n$$x(x - 3) = 0$$\n\n## Step 4: Use the Zero Product Property\n\nIf two things multiply to 0, one of them must be 0:\n\n- x = 0\n- x − 3 = 0, so x = 3\n\n## Step 5: Find the matching y-values\n\nPlug each x into the simpler (linear) equation, y = −2x + 3:\n\n- If x = 0: y = −2(0) + 3 = **3**\n- If x = 3: y = −2(3) + 3 = **−3**\n\n## Step 6: Check in the other equation\n\n- (0, 3): y = 0² − 5(0) + 3 = 3 ✓\n- (3, −3): y = 9 − 15 + 3 = −3 ✓\n\n## Answer\n\nThe solutions are **(0, 3)** and **(3, −3)**.\n\nThis makes sense because a line and a parabola can cross at 0, 1, or 2 points, and here they cross at 2.\n\nDo you want to try a similar problem on your own to practice?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's slow down and look at it a different way. I'll start with the big idea, then go through the steps in smaller pieces.\n\n## The big idea\n\nA solution to the system is a point (x, y) that works in **both** equations at the same time. Graphically, that's where the line and the parabola **cross**.\n\nAt a crossing point, both equations give the **same y** for the same x. So we look for the x-values where the two \"y machines\" give the same output.\n\n## Try it with numbers first\n\nLet's test a few x-values in both equations:\n\n| x | y = −2x + 3 | y = x² − 5x + 3 | Same? |\n|---|---|---|---|\n| 0 | 3 | 3 | ✅ Yes |\n| 1 | 1 | −1 | ❌ No |\n| 2 | −1 | −3 | ❌ No |\n| 3 | −3 | −3 | ✅ Yes |\n\nAt x = 0 and x = 3, both equations give the same y. Those are the crossing points. The algebra is just a way to find those x-values without guessing.\n\n## The algebra, slowly\n\n**1. Write \"line = parabola.\"**\n\n−2x + 3 = x² − 5x + 3\n\n**2. Get a 0 on one side.** I'll move the left side over by adding 2x to both sides, then subtracting 3 from both sides:\n\n- Add 2x: 3 = x² − 3x + 3\n- Subtract 3: 0 = x² − 3x\n\n**3. Factor out the x:**\n\n0 = x(x − 3)\n\n**4. Ask: what x-values make this equal 0?** If x = 0, the first factor is 0. If x = 3, the second factor is 0. Either one makes the whole product 0.\n\n**5. Find y** by putting each x back into one of the original equations. That gives (0, 3) and (3, −3).\n\n---\n\nWhich part is the most confusing?\n\n- Why we set the two equations equal\n- Moving terms around in step 2\n- Factoring\n- Finding y at the end\n- Something else\n\nTell me which one, and I'll explain just that part in more detail.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 692,
+    "output_tokens": 1502
+  }
+}

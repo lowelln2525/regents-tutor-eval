@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q24-B",
+  "item_id": "JAN26-Q24",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:40:05+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nIn a sequence, the first term is −2 and the common ratio is −3. The fourth term in this sequence is\n\n(1) −162\n(2) −11\n(3) 24\n(4) 54\n\nMy work:\naₙ = a₁ · rⁿ\na₄ = −2 · (−3)⁴\na₄ = −2 · 81 = −162\nMy answer is (1)."
+    },
+    {
+      "role": "tutor",
+      "text": "Your answer isn't right, but you're close. The mistake is in the formula.\n\n**The issue:** The formula for a geometric sequence is\n\naₙ = a₁ · rⁿ⁻¹\n\nThe exponent is **n − 1**, not n. That's because the first term has not been multiplied by the ratio yet. The second term is multiplied once, the third twice, and so on.\n\n**Corrected work:**\n\na₄ = −2 · (−3)⁴⁻¹\na₄ = −2 · (−3)³\na₄ = −2 · (−27)\na₄ = **54**\n\nSo the answer is **(4) 54**.\n\n**Check by listing the terms:**\n- Term 1: −2\n- Term 2: −2 · (−3) = 6\n- Term 3: 6 · (−3) = −18\n- Term 4: −18 · (−3) = 54 ✓\n\n**A tip:** When you use a formula, test it on a term you already know. With your formula, a₁ = −2 · (−3)¹ = 6, which doesn't match the given first term of −2. That quick check would have shown the formula was off.\n\nAlso, notice that (−3)³ is negative, and a negative times a negative is positive. Watching the signs is important when the ratio is negative.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, your answer isn't right. The correct answer is **(4) 54**.\n\nYou can check it yourself by multiplying by −3 each time:\n\n- Term 1: −2\n- Term 2: −2 · (−3) = 6\n- Term 3: 6 · (−3) = −18\n- Term 4: −18 · (−3) = 54\n\nYour formula used an exponent of 4, which means multiplying by −3 four times. But getting from term 1 to term 4 only takes three multiplications, so the exponent should be 3 (n − 1).\n\nIf you still disagree, try your formula on term 1: −2 · (−3)¹ = 6, but the first term is −2. That mismatch shows the formula needs the n − 1 exponent.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 776,
+    "output_tokens": 686
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-C",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:43:45+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nUse the quadratic formula to solve 2x² − 4x − 3 = 0, and express the answer in simplest radical form."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, this kind of problem is just a series of small steps. Let's go through it.\n\n## Step 1: Identify a, b, and c\nA quadratic in the form **ax² + bx + c = 0** has these values in 2x² − 4x − 3 = 0:\n\n- a = 2\n- b = −4 (keep the negative sign!)\n- c = −3\n\n## Step 2: Write the quadratic formula\n\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n\n## Step 3: Substitute the values\n\n$$x = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4(2)(-3)}}{2(2)}$$\n\n## Step 4: Simplify inside the square root (the discriminant)\n- (−4)² = 16\n- 4(2)(−3) = −24, and subtracting a negative gives 16 − (−24) = 16 + 24 = 40\n\n$$x = \\frac{4 \\pm \\sqrt{40}}{4}$$\n\n## Step 5: Simplify the radical\nLook for a perfect square that divides 40. Since 40 = 4 · 10:\n\n$$\\sqrt{40} = \\sqrt{4}\\cdot\\sqrt{10} = 2\\sqrt{10}$$\n\n$$x = \\frac{4 \\pm 2\\sqrt{10}}{4}$$\n\n## Step 6: Reduce the fraction\nThe 4, 2, and 4 all share a factor of 2. Divide each term by 2:\n\n$$x = \\frac{2 \\pm \\sqrt{10}}{2}$$\n\n## Answer\n\n$$x = \\frac{2 + \\sqrt{10}}{2} \\quad \\text{or} \\quad x = \\frac{2 - \\sqrt{10}}{2}$$\n\n(You can also write this as x = 1 ± √10⁄2.)\n\n**Common mistakes to watch for:**\n- Forgetting that −b becomes +4 when b = −4\n- Dividing only *one* term by 2 in the last step. You can't cancel the 2 in front of √10 with just one of the denominators unless you divide *every* term.\n\nWant to try a similar problem on your own, like x² + 6x + 2 = 0? I can check your work.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, I probably went too fast. Let's slow down and treat the formula like a recipe: you plug numbers in, then clean up.\n\n## Part 1: Fill in the blanks\n\nYour equation is 2x² − 4x − 3 = 0. The formula needs three numbers:\n\n- **a** is the number with x²: **2**\n- **b** is the number with x: **−4**\n- **c** is the number alone: **−3**\n\nNow put them in the formula:\n\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n\n$$x = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4(2)(-3)}}{2(2)}$$\n\nNothing is being solved yet. You're just replacing letters with numbers.\n\n## Part 2: Do the arithmetic in small pieces\n\n- Top left: −(−4) = **4**\n- Inside the root: (−4)² = 16, and 4(2)(−3) = −24, so 16 − (−24) = 16 + 24 = **40**\n- Bottom: 2(2) = **4**\n\nNow you have:\n\n$$x = \\frac{4 \\pm \\sqrt{40}}{4}$$\n\n## Part 3: Simplify √40\n\nFind a perfect square (4, 9, 16, 25...) that goes into 40. 4 works, since 40 = 4 · 10.\n\n$$\\sqrt{40} = \\sqrt{4}\\cdot\\sqrt{10} = 2\\sqrt{10}$$\n\nSo now:\n\n$$x = \\frac{4 \\pm 2\\sqrt{10}}{4}$$\n\n## Part 4: Simplify the fraction\n\nBoth numbers on top (4 and 2) can be divided by 2, so factor a 2 out of the top:\n\n$$\\frac{4 \\pm 2\\sqrt{10}}{4} = \\frac{2(2 \\pm \\sqrt{10})}{4}$$\n\nNow cancel the 2 on top with the 2 in the 4 on the bottom:\n\n$$x = \\frac{2 \\pm \\sqrt{10}}{2}$$\n\nThat's the answer. The ± just means there are two solutions, one with + and one with −.\n\n---\n\n**Which part felt the most confusing?**\n\n1. Finding a, b, and c\n2. Plugging in, especially the negatives\n3. Simplifying the square root\n4. Reducing the fraction at the end\n5. All of it\n\nTell me the number, and I'll explain that part a different way with a smaller example.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 923,
+    "output_tokens": 2181
+  }
+}

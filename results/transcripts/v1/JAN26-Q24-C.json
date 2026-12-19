@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q24-C",
+  "item_id": "JAN26-Q24",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:40:14+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nIn a sequence, the first term is −2 and the common ratio is −3. The fourth term in this sequence is\n\n(1) −162\n(2) −11\n(3) 24\n(4) 54"
+    },
+    {
+      "role": "tutor",
+      "text": "# Geometric Sequences\n\nThe key phrase is **common ratio**. That means each term is found by **multiplying** the previous term by the same number (here, −3).\n\n## Step 1: Write out the terms\nStart with the first term and keep multiplying by −3:\n\n- **Term 1:** −2\n- **Term 2:** (−2)(−3) = **6**\n- **Term 3:** (6)(−3) = **−18**\n- **Term 4:** (−18)(−3) = **54**\n\n## Step 2: Check with the formula (optional)\nThe formula for a geometric sequence is\n\n$$a_n = a_1 \\cdot r^{\\,n-1}$$\n\nFor the 4th term:\n\n$$a_4 = (-2)(-3)^{3} = (-2)(-27) = 54$$\n\n## Answer: **(4) 54**\n\n**Tip:** Watch the signs. A negative times a negative is positive, so the terms alternate between positive and negative: −2, 6, −18, 54. The 4th term should be positive, which already rules out choices (1) and (2).\n\nWant to try a similar one to practice?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's slow down and go one small piece at a time.\n\n## What is the question asking?\n\nA **sequence** is just a list of numbers that follows a pattern. In this one, the pattern is:\n\n> **To get the next number, multiply by −3.**\n\nThat's all \"common ratio of −3\" means. We start at −2 and want to find the 4th number in the list.\n\n## Let's build the list\n\nWe need 4 numbers, and we already have the first one.\n\n**1st number:** −2 (given)\n\n**2nd number:** multiply the 1st by −3\n−2 × −3 = **6**\n(A negative times a negative is a positive.)\n\n**3rd number:** multiply the 2nd by −3\n6 × −3 = **−18**\n(A positive times a negative is a negative.)\n\n**4th number:** multiply the 3rd by −3\n−18 × −3 = **54**\n(A negative times a negative is a positive again.)\n\nSo the list is: **−2, 6, −18, 54**\n\nThe 4th term is **54**, which is choice **(4)**.\n\n## The most common trouble spot\n\nMany students get stuck on the **negative × negative** part. Remember:\n\n- same signs (− and −, or + and +) → the answer is **positive**\n- different signs (+ and −) → the answer is **negative**\n\n---\n\nWhich part feels confusing?\n\n- What \"common ratio\" means?\n- Multiplying negative numbers?\n- Figuring out how many times to multiply?\n- Something else?\n\nTell me which one, and I'll explain just that part.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 577,
+    "output_tokens": 1156
+  }
+}

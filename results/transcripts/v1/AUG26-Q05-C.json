@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q05-C",
+  "item_id": "AUG26-Q05",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:42:13+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nDave bought a new car for $29,500. As soon as he drove it off the car lot, it began to depreciate in value. He was told that the car’s value would continue to decline at an average yearly rate of 17.5% for the first 5 years.\nThe function V(t) represents the value of Dave’s car in t years, where t ≤ 5. Which function correctly models this situation?\n\n(1) V(t) = 29,500(1 + 1.75)^t\n(2) V(t) = 29,500(1 − 1.75)^t\n(3) V(t) = 29,500(1 + 0.175)^t\n(4) V(t) = 29,500(1 − 0.175)^t"
+    },
+    {
+      "role": "tutor",
+      "text": "This is an exponential decay problem. Let's break it down step by step.\n\n**Step 1: Identify the starting value.**\nDave paid $29,500, so that's the initial value. Every choice starts with 29,500, so that part is already done.\n\n**Step 2: Decide whether it's growth or decay.**\nThe car is *depreciating*, which means its value is going *down*. For exponential decay, we use:\n\nV(t) = (starting value)(1 − r)^t\n\nwhere r is the rate written as a decimal. (For growth, you'd use 1 + r.)\n\n**Step 3: Convert the percent to a decimal.**\nTo change a percent to a decimal, divide by 100 (move the decimal point two places left):\n\n17.5% = 17.5 ÷ 100 = **0.175**\n\nBe careful: 1.75 would be 175%, which is not what the problem says.\n\n**Step 4: Put it together.**\nV(t) = 29,500(1 − 0.175)^t\n\n**Answer: (4)**\n\n**Why the others are wrong:**\n- (1) and (3) use a plus sign, which would model the car *gaining* value.\n- (1) and (2) use 1.75, which is 175%, not 17.5%.\n- (2) would give 1 − 1.75 = −0.75, a negative base, which makes no sense for a car's value.\n\n**Quick check:** After 1 year, V(1) = 29,500(0.825) ≈ $24,337.50. That's a drop of about 17.5% from $29,500, which matches the problem.\n\nWhen you see a problem like this, ask yourself two questions: is it growing or shrinking (plus or minus), and what is the percent as a decimal?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's try it a different way. Forget the formulas for a minute and just follow the car's value year by year.\n\n**Start:** The car is worth $29,500.\n\n**After 1 year:** It loses 17.5% of its value.\n- 17.5% of 29,500 = 0.175 × 29,500 = $5,162.50 lost\n- New value: 29,500 − 5,162.50 = **$24,337.50**\n\n**A shortcut:** Losing 17.5% means you *keep* 82.5% of the value (100% − 17.5% = 82.5%). So instead of subtracting, you can just multiply by 0.825:\n\n29,500 × 0.825 = $24,337.50 (same answer!)\n\n**After 2 years:** It loses another 17.5%, so multiply by 0.825 again:\n\n29,500 × 0.825 × 0.825 = 29,500(0.825)²\n\n**After 3 years:**\n\n29,500(0.825)³\n\nDo you see the pattern? Each year you multiply by 0.825 one more time, so after *t* years:\n\n**V(t) = 29,500(0.825)^t**\n\n**Now match it to the choices.** Choice (4) says 29,500(1 − 0.175)^t. What is 1 − 0.175?\n\n1 − 0.175 = **0.825**\n\nThat's exactly what we found, so the answer is **(4)**.\n\n**The main idea:**\n- Losing 17.5% each year means multiplying by (1 − 0.175) each year.\n- Percent to decimal: 17.5% = 0.175. The other choices use 1.75, which would be 175%.\n\nWhich part is confusing for you? It might be:\n1. Changing a percent into a decimal\n2. Why we multiply instead of subtract\n3. Why the exponent is *t*\n4. Something else\n\nTell me and we'll go through that part.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1070,
+    "output_tokens": 1204
+  }
+}

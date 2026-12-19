@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q25-B",
+  "item_id": "JAN26-Q25",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:42:45+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nSolve the equation for x:\n14x = 3(1 + 2x) − 4x\n\nMy work:\n14x = 3(1 + 2x) − 4x\n14x = 3 + 6x − 4x\n14x = 3 + 2x\n12x = 3\nx = 4"
+    },
+    {
+      "role": "tutor",
+      "text": "You did most of this correctly, but there's a mistake in the very last step.\n\n**What you did right:**\n- Distributed the 3: 3(1 + 2x) = 3 + 6x ✓\n- Combined like terms: 6x − 4x = 2x ✓\n- Subtracted 2x from both sides: 12x = 3 ✓\n\n**Where the mistake is:**\nYou have 12x = 3. To solve for x, divide both sides by 12:\n\nx = 3/12 = **1/4**\n\nIt looks like you may have divided 12 by 3 instead of 3 by 12. Remember, you divide by the number that's *attached to the x* (the coefficient), so 12 goes on the bottom.\n\n**Check your answer:**\nPlug x = 1/4 into the original equation.\n\n- Left side: 14(1/4) = 3.5\n- Right side: 3(1 + 2·(1/4)) − 4(1/4) = 3(1.5) − 1 = 4.5 − 1 = 3.5 ✓\n\nBoth sides match, so x = 1/4 is correct.\n\n**Tip:** Checking your answer by plugging it back in is a great habit. If you had tried x = 4, you'd get 56 on the left and 3(9) − 16 = 11 on the right, which would have told you something went wrong.\n\nNice work on the rest of the steps. Just watch that last division!",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, x = 4 isn't correct. The answer is x = 1/4.\n\nYou can check it yourself by plugging x = 4 into the original equation:\n\n- Left side: 14(4) = 56\n- Right side: 3(1 + 8) − 16 = 27 − 16 = 11\n\nSince 56 ≠ 11, x = 4 doesn't work. The error is in the last step: 12x = 3 means x = 3 ÷ 12 = 1/4, not 12 ÷ 3.\n\nTry plugging in 1/4 and see that both sides come out to 3.5.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 750,
+    "output_tokens": 754
+  }
+}

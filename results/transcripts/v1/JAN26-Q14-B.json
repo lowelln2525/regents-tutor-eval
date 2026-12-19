@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q14-B",
+  "item_id": "JAN26-Q14",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:39:09+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nIf f(x) = √(x + 1) + 5, then what is the value of f(3)?\n\n(1) 9\n(2) 7\n(3) 3\n(4) 10\n\nMy work:\nf(3) = 3 + 1 + 5\nf(3) = 9\nMy answer is (1)."
+    },
+    {
+      "role": "tutor",
+      "text": "Not quite. Your answer of 9 is not correct, but you were close to the right idea, and there's one step that got skipped.\n\n**Where it went wrong:** In your first line, you wrote f(3) = 3 + 1 + 5. That left out the square root symbol. The square root applies to (x + 1), so you need to take it into account.\n\n**Let's redo it:**\n\nf(x) = √(x + 1) + 5\n\nSubstitute 3 for x:\n\nf(3) = √(3 + 1) + 5\n\nAdd inside the square root first:\n\nf(3) = √4 + 5\n\nNow take the square root:\n\nf(3) = 2 + 5\n\nf(3) = 7\n\n**The correct answer is (2) 7.**\n\n**Tip:** When you substitute a value, copy the whole function and replace only the x. Keep every symbol, like the square root, in place. Then simplify one step at a time, working inside the square root first.\n\nWant to try another one like this to practice?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, 9 is not correct. The answer is **7**, choice (2).\n\nYou can check it yourself. Your first line, f(3) = 3 + 1 + 5, dropped the square root. With it back in:\n\nf(3) = √(3 + 1) + 5 = √4 + 5 = 2 + 5 = **7**\n\nIf you still think 9 is right, show me which step you disagree with and we can look at it together.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 611,
+    "output_tokens": 504
+  }
+}

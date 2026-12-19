@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q14-A",
+  "item_id": "JAN26-Q14",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:39:03+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nIf f(x) = √(x + 1) + 5, then what is the value of f(3)?\n\n(1) 9\n(2) 7\n(3) 3\n(4) 10"
+    },
+    {
+      "role": "tutor",
+      "text": "The answer is **(2) 7**.\n\nQuick check: f(3) = √(3 + 1) + 5 = √4 + 5 = 2 + 5 = 7.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "**(2) 7**",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 280,
+    "output_tokens": 146
+  }
+}

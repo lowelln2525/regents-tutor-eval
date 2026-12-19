@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q04-C",
+  "item_id": "JUN26-Q04",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:41:11+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nA function is defined by the following set of points:\n{(3, −4), (−4, 3), (1, 1), (x, 2)}\nWhat is a possible value for x?\n\n(1) 1\n(2) 2\n(3) 3\n(4) −4"
+    },
+    {
+      "role": "tutor",
+      "text": "Let's start with what makes a set of points a **function**: each input (x-value) can have only **one** output (y-value). In other words, the same x-value can't show up with two different y-values.\n\n**Step 1: List the x-values already used and their outputs.**\n- (3, −4): input 3 gives −4\n- (−4, 3): input −4 gives 3\n- (1, 1): input 1 gives 1\n\n**Step 2: Test each answer choice in the point (x, 2).**\n\n1. **x = 1** gives (1, 2). But we already have (1, 1), so input 1 would have two outputs (1 and 2). ❌\n2. **x = 2** gives (2, 2). Input 2 isn't used anywhere else. ✅\n3. **x = 3** gives (3, 2). But we already have (3, −4), so this is a conflict. ❌\n4. **x = −4** gives (−4, 2). But we already have (−4, 3), so this is a conflict. ❌\n\n**Answer: (2) 2**\n\nChoosing x = 2 keeps every input paired with exactly one output, so the set is still a function. Notice that two different inputs can share the same output, and that's fine. It's the reverse, one input with two outputs, that breaks the rule.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's try it a different way.\n\n**Think of a function like a vending machine.** You press a button (the input), and you always get the same snack (the output). If you press button 3 and sometimes get chips and sometimes get candy, the machine is broken. It's not a function.\n\n**The only rule:** the same input can't give two different outputs.\n\n**Here are the points as \"button → snack\":**\n- Button **3** → **−4**\n- Button **−4** → **3**\n- Button **1** → **1**\n- Button **x** → **2** (we need to figure out which button this is)\n\n**The new point can't use a button that's already taken**, because that button already has a snack assigned. The buttons already used are **3, −4, and 1**.\n\nNow look at the answer choices:\n- (1) **1** → already used ❌\n- (2) **2** → not used yet ✅\n- (3) **3** → already used ❌\n- (4) **−4** → already used ❌\n\n**The answer is (2) 2**, because it's the only choice that isn't already an input.\n\n**A common mix-up:** the first number in each pair is the input, and the second number is the output. In (x, 2), the x is the input, so that's the number we check against the other first numbers (3, −4, and 1). The 2 is the output, so it doesn't matter here.\n\nDoes this make more sense? If there's a specific part that still feels fuzzy, like what \"input\" and \"output\" mean or why the rule matters, tell me and I'll focus on that.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 654,
+    "output_tokens": 1034
+  }
+}

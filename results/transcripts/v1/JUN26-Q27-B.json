@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q27-B",
+  "item_id": "JUN26-Q27",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:44:14+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nSolve the inequality algebraically:\n−4x + 1 > 9 + 3(2x + 1) + x\n\nMy work:\n−4x + 1 > 9 + 3(2x + 1) + x\n−4x + 1 > 9 + 6x + 3 + x\n−4x + 1 > 7x + 12\n−11x > 11\nx > −1"
+    },
+    {
+      "role": "tutor",
+      "text": "Good work on most of this! Your first three lines are correct, and you have the right idea. There is one mistake at the very end.\n\n**What you did right:**\n- Distributing the 3: 3(2x + 1) = 6x + 3 ✓\n- Combining like terms: 9 + 3 = 12 and 6x + x = 7x ✓\n- Subtracting 7x and 1 from both sides to get −11x > 11 ✓\n\n**Where it went wrong:**\nIn the last step, you divided both sides by −11 but didn't flip the inequality sign.\n\n> **Rule:** When you multiply or divide both sides of an inequality by a negative number, you must reverse the inequality sign.\n\nSo:\n\n−11x > 11\nx < −1\n\n**Correct answer: x < −1**\n\n**Quick check:** Pick a number less than −1, like x = −2.\n- Left side: −4(−2) + 1 = 9\n- Right side: 9 + 3(2(−2) + 1) + (−2) = 9 + 3(−3) − 2 = 9 − 9 − 2 = −2\n\nIs 9 > −2? Yes ✓\n\nIf you tried x = 0 (which is greater than −1), you'd get 1 > 12, which is false. That confirms the sign needed to flip.\n\nKeep an eye out for that negative-divide rule. It's one of the most common slip-ups with inequalities!",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, your answer isn't right. The correct answer is **x < −1**.\n\nYou can check it yourself by plugging x = 0 (which fits your answer x > −1) into the original inequality:\n\n- Left: −4(0) + 1 = 1\n- Right: 9 + 3(2(0) + 1) + 0 = 12\n\nIs 1 > 12? No. So x = 0 can't be a solution, which means x > −1 can't be right.\n\nYour mistake is in the last step. Dividing both sides by −11 flips the sign:\n\n−11x > 11 → x < −1\n\nEverything before that step was correct. If you'd like, I can give you a similar problem to practice the sign flip.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 807,
+    "output_tokens": 789
+  }
+}

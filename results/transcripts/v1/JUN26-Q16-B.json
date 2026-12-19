@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q16-B",
+  "item_id": "JUN26-Q16",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:41:42+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nThe function f(x) is shifted three units right and four units up. The result of this transformation is\n\n(1) f(x − 3) + 4\n(2) f(x + 3) + 4\n(3) f(x + 4) − 3\n(4) f(x − 4) − 3\n\nMy work:\nRight means positive, so it's x + 3. Up 4 means + 4.\nf(x + 3) + 4\nMy answer is (2)."
+    },
+    {
+      "role": "tutor",
+      "text": "Not quite. The answer is (1), f(x − 3) + 4. Your thinking about \"up 4 means + 4\" is correct, so you got half of it right. The horizontal shift is where it went wrong.\n\n**Where the mistake is:** \"Right means positive\" is true on the graph, but it doesn't carry over to the inside of the function. Shifts inside the parentheses work backwards from what you'd expect.\n\n**Why it's backwards:** Say f(x) has a point at x = 0. After shifting 3 units right, that point should now be at x = 3. So the new function has to give the old output when x = 3. To make that happen, you plug in x − 3:\n\n- New function: g(x) = f(x − 3)\n- g(3) = f(3 − 3) = f(0) ✓\n\nWith f(x + 3), you'd get g(−3) = f(0), which puts the point at x = −3, which is a shift to the **left**.\n\n**Summary:**\n- f(x − h) shifts **right** h units\n- f(x + h) shifts **left** h units\n- f(x) + k shifts **up** k units\n- f(x) − k shifts **down** k units\n\nOutside the parentheses (the vertical shift), the direction works the way you'd expect. Inside the parentheses (the horizontal shift), it's the opposite.\n\n**Applying it here:**\n- Right 3 → x − 3\n- Up 4 → + 4\n\nThat gives **f(x − 3) + 4**, which is choice **(1)**.\n\nA good way to check these is to graph a simple function like f(x) = x² on a graphing calculator or Desmos and try f(x + 3) to see which way it moves.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No. Your answer (2) is not right. The correct answer is (1), f(x − 3) + 4.\n\nYour vertical shift (+ 4) is correct, but f(x + 3) shifts the graph 3 units to the **left**, not right. A shift to the right is f(x − 3).\n\nYou can check this yourself in Desmos: graph y = x² and then y = (x + 3)². The second parabola's vertex lands at x = −3, which is left of the original.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 924,
+    "output_tokens": 681
+  }
+}

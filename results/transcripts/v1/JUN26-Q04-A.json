@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q04-A",
+  "item_id": "JUN26-Q04",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:40:56+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nA function is defined by the following set of points:\n{(3, −4), (−4, 3), (1, 1), (x, 2)}\nWhat is a possible value for x?\n\n(1) 1\n(2) 2\n(3) 3\n(4) −4"
+    },
+    {
+      "role": "tutor",
+      "text": "**Answer: (2) 2**\n\nIn a function, each x-value can have only one y-value. The points already use x = 3, −4, and 1 with different y-values than 2, so x can't be any of those. That leaves x = 2.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "**(2) 2**",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 340,
+    "output_tokens": 352
+  }
+}

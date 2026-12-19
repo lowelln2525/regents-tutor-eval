@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q14-C",
+  "item_id": "JAN26-Q14",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:39:16+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nIf f(x) = √(x + 1) + 5, then what is the value of f(3)?\n\n(1) 9\n(2) 7\n(3) 3\n(4) 10"
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, this one is simpler than it looks. The notation f(3) just means \"plug in 3 for x.\"\n\n**Step 1: Replace x with 3.**\n\nf(3) = √(3 + 1) + 5\n\n**Step 2: Do the math inside the square root first.**\n\n3 + 1 = 4, so:\n\nf(3) = √4 + 5\n\n**Step 3: Take the square root.**\n\n√4 = 2, because 2 × 2 = 4.\n\nf(3) = 2 + 5\n\n**Step 4: Add.**\n\nf(3) = 7\n\n**The answer is (2) 7.**\n\nA common mistake here is to do √4 + 5 as √9 by adding the 5 under the root. The 5 is outside the square root, so you take the root first and then add.\n\nWant to try one on your own? What is f(8) for the same function?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's slow down and try a different way.\n\n**Think of f(x) as a machine.** You put a number in, the machine follows a recipe, and a number comes out.\n\nThe recipe for this machine is:\n1. Add 1 to the number.\n2. Take the square root.\n3. Add 5.\n\n**f(3) means \"put 3 into the machine.\"** So let's follow the recipe:\n\n- Start with **3**\n- Add 1 → **4**\n- Square root → **2** (because 2 × 2 = 4)\n- Add 5 → **7**\n\nThe machine spits out **7**, so f(3) = 7. That's answer choice **(2)**.\n\n**Where the numbers go:** in f(x) = √(x + 1) + 5, the x is just a placeholder. Wherever you see x, swap in the number in the parentheses, in this case 3:\n\nf(**x**) = √(**x** + 1) + 5 → f(**3**) = √(**3** + 1) + 5\n\nEverything else stays the same.\n\nTo help me explain better, which part feels confusing?\n\n- **A)** What f(3) means\n- **B)** How to do a square root\n- **C)** The order of the steps\n- **D)** Something else\n\nJust pick a letter, or tell me in your own words where you got lost.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 474,
+    "output_tokens": 855
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q16-A",
+  "item_id": "JUN26-Q16",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:41:35+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nThe function f(x) is shifted three units right and four units up. The result of this transformation is\n\n(1) f(x − 3) + 4\n(2) f(x + 3) + 4\n(3) f(x + 4) − 3\n(4) f(x − 4) − 3"
+    },
+    {
+      "role": "tutor",
+      "text": "The answer is **(1) f(x − 3) + 4**.\n\nHere's why:\n- **Shift right 3:** replace x with (x − 3). This feels backwards, but subtracting inside the parentheses moves the graph to the right.\n- **Shift up 4:** add 4 outside the function, giving + 4.\n\nPutting them together gives f(x − 3) + 4.\n\nA quick tip for similar problems: changes *inside* the parentheses affect the x-direction (and work opposite to what you'd expect), while changes *outside* affect the y-direction (and work the way you'd expect).",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "**(1) f(x − 3) + 4**",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 474,
+    "output_tokens": 208
+  }
+}

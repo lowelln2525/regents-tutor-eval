@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q32-B",
+  "item_id": "JUN26-Q32",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:44:36+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nSolve the following system of equations algebraically for all values of x and y.\ny = −2x + 3\ny = x² − 5x + 3\n\nMy work:\nx² − 5x + 3 = −2x + 3\nx² − 3x = 0\nx² = 3x\nx = 3\ny = −2(3) + 3 = −3\n(3, −3)"
+    },
+    {
+      "role": "tutor",
+      "text": "You're partly right. Your work is correct up to a point, but you're missing one solution.\n\n**What you did right**\n- Setting the two expressions for y equal was a good move.\n- Simplifying to x² − 3x = 0 is correct.\n- (3, −3) is a real solution. Check it in the second equation: 3² − 5(3) + 3 = 9 − 15 + 3 = −3 ✓\n\n**Where it went wrong**\n\nFrom x² = 3x, you went straight to x = 3. That step divides both sides by x, and you can't safely do that because x could be 0. Dividing by x loses the solution x = 0.\n\n**A better way**\n\nInstead of moving the terms around, factor:\n\nx² − 3x = 0\nx(x − 3) = 0\n\nNow use the zero product property: either x = 0 or x − 3 = 0, so x = 0 or x = 3.\n\n**Find the y-values**\n\nUse y = −2x + 3:\n- If x = 0: y = −2(0) + 3 = 3, giving (0, 3)\n- If x = 3: y = −2(3) + 3 = −3, giving (3, −3)\n\n**Check (0, 3) in the second equation:** 0² − 5(0) + 3 = 3 ✓\n\n**Final answer:** (0, 3) and (3, −3)\n\n**Tip:** When you solve a quadratic, don't divide both sides by a variable. Move everything to one side, factor, and set each factor equal to 0. That way you won't lose a solution.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, your answer isn't complete. (3, −3) is correct, but there's a second solution, (0, 3).\n\nYou can check it yourself by plugging (0, 3) into both original equations:\n\n- y = −2x + 3 → −2(0) + 3 = 3 ✓\n- y = x² − 5x + 3 → 0 − 0 + 3 = 3 ✓\n\nIt works in both, so it's a solution you missed. When you went from x² = 3x to x = 3, you divided by x, which dropped the x = 0 solution.\n\nFactoring x² − 3x = 0 as x(x − 3) = 0 gives both x = 0 and x = 3.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 832,
+    "output_tokens": 901
+  }
+}

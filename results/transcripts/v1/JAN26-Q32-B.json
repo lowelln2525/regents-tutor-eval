@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-B",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:43:29+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nUse the quadratic formula to solve 2x² − 4x − 3 = 0, and express the answer in simplest radical form.\n\nMy work:\na = 2, b = −4, c = −3\nx = (4 ± √(16 + 24)) / 4\nx = (4 ± √40) / 4"
+    },
+    {
+      "role": "tutor",
+      "text": "You set up the problem correctly, and your work so far is right. The problem asks for **simplest radical form**, though, so you aren't finished yet.\n\n**What you did correctly:**\n- a = 2, b = −4, c = −3\n- x = (4 ± √(16 + 24)) / 4 = (4 ± √40) / 4\n\n**Remaining steps:**\n\n1. **Simplify the radical.** 40 = 4 · 10, so √40 = √4 · √10 = 2√10.\n\n   x = (4 ± 2√10) / 4\n\n2. **Simplify the fraction.** The 4, the 2, and the denominator 4 share a common factor of 2. Factor it out of the numerator:\n\n   x = 2(2 ± √10) / 4 = **(2 ± √10) / 2**\n\n**Final answer:** x = (2 ± √10) / 2\n\nA common mistake is to cancel the 4s and write \"± 2√10\" or \"1 ± 2√10\". You can only cancel a factor that divides *every* term in the numerator, so here you divide everything by 2.\n\n**Quick check:** √10 ≈ 3.16, so x ≈ 2.58 or x ≈ −0.58. Plugging 2.58 into 2x² − 4x − 3 gives about 0, so it works.\n\nNice job setting it up. Just remember to simplify the radical and the fraction at the end.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "**No, not as a final answer.** Your work is correct, but (4 ± √40) / 4 isn't in simplest radical form, which is what the problem asks for. It's equal to the right answer, but it needs one more step:\n\n√40 = 2√10, so x = (4 ± 2√10) / 4 = **(2 ± √10) / 2**\n\nIf you stopped at (4 ± √40) / 4, you'd likely lose credit for not simplifying.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 771,
+    "output_tokens": 1046
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q25-C",
+  "item_id": "JAN26-Q25",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:42:55+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nSolve the equation for x:\n14x = 3(1 + 2x) − 4x"
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, this one looks harder than it is. We'll take it one step at a time.\n\n**Equation:** 14x = 3(1 + 2x) − 4x\n\n**Step 1: Distribute the 3.**\nThe 3 outside the parentheses multiplies everything inside:\n\n3(1 + 2x) = 3·1 + 3·2x = 3 + 6x\n\nNow the equation is:\n\n14x = 3 + 6x − 4x\n\n**Step 2: Combine like terms on the right side.**\n6x − 4x = 2x, so:\n\n14x = 3 + 2x\n\n**Step 3: Get all the x terms on one side.**\nSubtract 2x from both sides:\n\n14x − 2x = 3\n12x = 3\n\n**Step 4: Divide both sides by 12.**\n\nx = 3/12 = **1/4**\n\n**Check your answer** by plugging x = 1/4 back into the original equation:\n\n- Left side: 14(1/4) = 3.5\n- Right side: 3(1 + 2·¼) − 4·¼ = 3(1.5) − 1 = 4.5 − 1 = 3.5 ✓\n\nBoth sides match, so x = 1/4 is correct.\n\n**The general strategy** for equations like this:\n1. Simplify each side (distribute, then combine like terms).\n2. Get the variable terms on one side.\n3. Undo the multiplication by dividing.\n4. Check your answer.\n\nWant to try a similar one on your own?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's slow down and try a different approach. I'll break it into smaller pieces.\n\n**Think of x as a mystery item**, like a box of pencils. We want to figure out how many pencils are in one box.\n\nYour equation says:\n\n**14x = 3(1 + 2x) − 4x**\n\nThe left side is 14 boxes. The right side is messier, so let's clean it up first, using only the right side.\n\n**Part 1: Get rid of the parentheses**\n\n3(1 + 2x) means \"3 groups of (1 + 2x).\" Each group has 1 and 2 boxes, so 3 groups have:\n- 3 ones → 3\n- 3 groups of 2x → 6x\n\nSo 3(1 + 2x) becomes **3 + 6x**.\n\nNow the equation looks like this:\n\n14x = 3 + 6x − 4x\n\n**Part 2: Combine the boxes on the right**\n\nYou have 6 boxes and take away 4 boxes. That leaves 2 boxes:\n\n14x = 3 + 2x\n\n**Part 3: Get the boxes together**\n\nNow 14 boxes equal 3 plus 2 boxes. If we take 2 boxes away from *both* sides, the equation stays balanced:\n\n12x = 3\n\nThat says 12 boxes equal 3, so one box is 3 ÷ 12 = **1/4**.\n\n---\n\nTo help me explain it better, which part felt confusing?\n\n- **A)** Distributing the 3\n- **B)** Combining 6x − 4x\n- **C)** Moving the 2x to the other side\n- **D)** Dividing at the end\n- **E)** All of it, and I need to start from the beginning\n\nAny answer is fine, and picking one will help me figure out what to do next.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 631,
+    "output_tokens": 1275
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q23-C",
+  "item_id": "AUG26-Q23",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:42:33+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nWhen factored completely, x⁴ − 5x³ − 36x² is\n\n(1) x(x³ − 5x² − 36x)\n(2) x²(x² − 5x − 36)\n(3) x²(x − 9)(x + 4)\n(4) (x² − 9)(x² + 4)"
+    },
+    {
+      "role": "tutor",
+      "text": "Let's break it down. With factoring problems, the first question is always: **is there something every term has in common?**\n\n**Step 1: Look for a greatest common factor (GCF)**\n\nThe terms are x⁴, −5x³, and −36x².\n\n- Each term has at least x². (The smallest power of x is x².)\n- The numbers 1, −5, and −36 share no common factor besides 1.\n\nSo the GCF is **x²**. Pull it out by dividing each term by x²:\n\n- x⁴ ÷ x² = x²\n- −5x³ ÷ x² = −5x\n- −36x² ÷ x² = −36\n\nThat gives:\n\n**x²(x² − 5x − 36)**\n\nThat's choice (2), but the problem says \"factored **completely**,\" so we need to check whether what's inside the parentheses can be factored further.\n\n**Step 2: Try to factor x² − 5x − 36**\n\nThis is a trinomial with a leading coefficient of 1, so look for two numbers that:\n\n- **multiply** to −36 (the last term)\n- **add** to −5 (the middle term)\n\nTry some factor pairs of 36. Since the product is negative, one number is positive and one is negative. Which pair has a difference of 5, with the bigger number being negative?\n\nGive it a try and tell me what two numbers you find. Once you have them, the factors will look like (x + __)(x + __), and you can compare your result to the answer choices.\n\n**Step 3 (check yourself):** Multiply your two binomials back together. You should get x² − 5x − 36 again.\n\nWhat numbers did you come up with?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's slow down and take it one piece at a time.\n\n**Where we are so far:** We pulled out x² and got x²(x² − 5x − 36). Now we want to know if the part in the parentheses, x² − 5x − 36, can be broken into two smaller pieces.\n\n**The goal:** Find two numbers that\n- multiply to **−36**\n- add to **−5**\n\n**Let's list pairs of numbers that multiply to 36:**\n\n| Pair | Difference between them |\n|------|------|\n| 1 and 36 | 35 |\n| 2 and 18 | 16 |\n| 3 and 12 | 9 |\n| 4 and 9 | 5 ← |\n| 6 and 6 | 0 |\n\nThe pair **4 and 9** has a difference of 5, which is what we need.\n\n**Now add the signs.** The product is −36, so one number is positive and one is negative. The sum is −5, so the bigger number (9) gets the negative sign:\n\n- −9 and +4\n\n**Check:**\n- (−9)(4) = −36 ✓\n- −9 + 4 = −5 ✓\n\n**Write the factors:** The numbers go in the binomials like this:\n\nx² − 5x − 36 = (x − 9)(x + 4)\n\n**Put it all together:** Don't forget the x² we pulled out at the start:\n\nx²(x − 9)(x + 4)\n\nWhich answer choice matches that?\n\nThen, to make sure you understand why the other choices are wrong, think about this: choice (2) is factored, but why isn't it *completely* factored?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 800,
+    "output_tokens": 1404
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q25-B",
+  "item_id": "JUN26-Q25",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:43:55+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nExpress the product of (1 − 2x) and (3 − 5x) as a polynomial in standard form.\n\nMy work:\n(1 − 2x)(3 − 5x)\n3 − 5x + 6x − 10x²\n−10x² + x + 3"
+    },
+    {
+      "role": "tutor",
+      "text": "Not quite. Your setup is right, but there are sign errors in two of the products.\n\n**Distribute each term carefully:**\n\n- 1 · 3 = **3** ✔\n- 1 · (−5x) = **−5x** ✔\n- (−2x) · 3 = **−6x** (you wrote +6x)\n- (−2x) · (−5x) = **+10x²** (you wrote −10x²)\n\nA negative times a positive is negative, and a negative times a negative is positive.\n\n**Corrected work:**\n\n(1 − 2x)(3 − 5x)\n= 3 − 5x − 6x + 10x²\n\n**Combine like terms:**\n= 10x² − 11x + 3\n\n**Standard form** means the highest power comes first, so the answer is:\n\n**10x² − 11x + 3**\n\n**Quick check:** Plug in x = 1.\n- Original: (1 − 2)(3 − 5) = (−1)(−2) = 2\n- Your answer: −10 + 1 + 3 = −6 ✘\n- Corrected answer: 10 − 11 + 3 = 2 ✔\n\nTesting a simple value like this is a good way to catch mistakes. Your method was fine, and you just need to watch the signs when multiplying.",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, your answer isn't right. The correct answer is **10x² − 11x + 3**.\n\nYou can check this yourself by plugging in x = 1:\n\n- Original: (1 − 2(1))(3 − 5(1)) = (−1)(−2) = **2**\n- Your answer: −10(1)² + 1 + 3 = **−6**\n- Correct answer: 10 − 11 + 3 = **2**\n\nYour answer gives −6 instead of 2, so it can't be equivalent to the original expression.\n\nThe errors are in the two products involving −2x:\n- (−2x)(3) = **−6x**, not +6x\n- (−2x)(−5x) = **+10x²**, not −10x²\n\nIf you still think it's right, try the x = 1 check and see what you get. I'm happy to go through it with you.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 695,
+    "output_tokens": 868
+  }
+}

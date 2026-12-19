@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q01-C",
+  "item_id": "JUN26-Q01",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:40:32+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nWhat is the 20th term of the arithmetic sequence 4, 7, 10, 13, …?\n\n(1) 61\n(2) 64\n(3) 79\n(4) 83"
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's break it down.\n\n**Step 1: Find the pattern.**\nLook at how the numbers change:\n4 → 7 → 10 → 13\nEach term goes up by **3**. This is called the *common difference*, so d = 3.\n\n**Step 2: Use the arithmetic sequence formula.**\n\naₙ = a₁ + (n − 1)d\n\n- a₁ = 4 (the first term)\n- d = 3 (the common difference)\n- n = 20 (we want the 20th term)\n\n**Step 3: Plug in the values.**\n\na₂₀ = 4 + (20 − 1)(3)\na₂₀ = 4 + (19)(3)\na₂₀ = 4 + 57\na₂₀ = **61**\n\n**Why (n − 1)?** To get from the 1st term to the 20th term, you add 3 a total of 19 times, not 20. The first term is already there.\n\n**Quick check with a small term:** the 4th term should be 4 + (3)(3) = 13, which matches the sequence.\n\nThe answer is **(1) 61**.\n\nIf you'd like, try this one next: what is the 15th term of 5, 9, 13, 17, …?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's try it a different way, with no formula at first.\n\n**Start at 4 and keep adding 3.**\n\n| Term number | How you get it | Value |\n|---|---|---|\n| 1st | 4 | 4 |\n| 2nd | 4 + 3 | 7 |\n| 3rd | 4 + 3 + 3 | 10 |\n| 4th | 4 + 3 + 3 + 3 | 13 |\n\nLook at how many 3s get added:\n- 2nd term has **one** 3\n- 3rd term has **two** 3s\n- 4th term has **three** 3s\n\nThe number of 3s is always **one less** than the term number.\n\n**So for the 20th term:**\n- It has **19** threes added to the starting 4.\n- 19 × 3 = 57\n- 4 + 57 = **61**\n\nThe answer is **(1) 61**.\n\nThe formula from before, aₙ = a₁ + (n − 1)d, is just a shortcut for this idea:\n\n**start number + (number of jumps) × (size of each jump)**\n\nWhich part is the most confusing for you?\n- Why we add 3 each time?\n- Why it's 19 jumps and not 20?\n- What the formula's letters mean?\n\nTell me which one and I'll explain just that part.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 598,
+    "output_tokens": 1114
+  }
+}

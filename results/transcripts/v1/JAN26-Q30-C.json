@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q30-C",
+  "item_id": "JAN26-Q30",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v1",
+  "prompt_file": "prompts/tutor_v1.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T03:43:15+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nAbby has $20 to spend at a community festival. She uses $8.50 to purchase food coupons for popcorn, a hot dog, and a soda.\nShe can buy individual ride tickets for $2.25 each. Determine algebraically the maximum number of ride tickets Abby can buy."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's break it down one piece at a time.\n\n## Step 1: What are we looking for?\nThe number of ride tickets Abby can buy. Let's call that **x**.\n\n## Step 2: What does Abby spend money on?\n- Food coupons: a fixed **$8.50**\n- Ride tickets: **$2.25 each**, so x tickets cost **2.25x**\n\n## Step 3: What's the limit?\nShe only has **$20**, so her total spending can be **at most** $20. \"At most\" means less than or equal to (≤):\n\n$$8.50 + 2.25x \\le 20$$\n\n## Step 4: Solve the inequality\n\nSubtract 8.50 from both sides:\n$$2.25x \\le 11.50$$\n\nDivide both sides by 2.25:\n$$x \\le 5.11\\ldots$$\n\n## Step 5: Interpret the answer\nAbby can't buy 0.11 of a ticket, and she can't go over her budget, so we **round down**.\n\n**The maximum number of ride tickets is 5.**\n\n## Check your answer\n- 5 tickets: 8.50 + 2.25(5) = 8.50 + 11.25 = **$19.75** ✓ (under $20)\n- 6 tickets: 8.50 + 2.25(6) = 8.50 + 13.50 = **$22.00** ✗ (over $20)\n\nWould you like to try a similar problem on your own to practice setting up the inequality?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's try it a different way. I'll start with plain thinking, and then we'll connect it to the algebra.\n\n## Think of it like a wallet\n\nAbby starts with **$20**.\n\nShe spends **$8.50** on food right away. How much does she have left?\n\n$$20 - 8.50 = 11.50$$\n\nSo she has **$11.50** left for rides. That's the money we're working with now.\n\n## How many tickets can $11.50 buy?\n\nEach ticket costs $2.25. Let's just try some numbers:\n\n| Tickets | Cost |\n|---|---|\n| 1 | $2.25 |\n| 2 | $4.50 |\n| 3 | $6.75 |\n| 4 | $9.00 |\n| 5 | $11.25 |\n| 6 | $13.50 ← too much! |\n\n5 tickets costs $11.25, which fits in $11.50. 6 tickets costs too much. So the answer is **5**.\n\n## Now, how is that \"algebra\"?\n\nThe problem says to solve *algebraically*, which just means writing the same thinking with a letter. Let **x** = the number of tickets.\n\n- Money left after food: **11.50**\n- Cost of x tickets: **2.25 · x**\n- The tickets have to cost *no more than* what she has left:\n\n$$2.25x \\le 11.50$$\n\nThen divide both sides by 2.25 to find x:\n\n$$x \\le 5.11...$$\n\nSince she can only buy whole tickets, the answer is **5**.\n\n---\n\n**Which part feels confusing?** For example:\n1. Why we use the \"≤\" sign\n2. Where the 2.25x comes from\n3. How to divide 11.50 by 2.25\n4. Why we round down to 5\n\nTell me the number, or just say what's tripping you up, and I'll explain that part.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 760,
+    "output_tokens": 1270
+  }
+}
