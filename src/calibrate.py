@@ -131,7 +131,10 @@ def main() -> None:
                            "hand-scored gold set. Under each line, note what you changed and why.\n\n",
                            encoding="utf-8")
         parts = ", ".join(f"{SHORT_NAMES[name]} {agreement[name]:.0%}" for name in CRITERIA)
+        existing = log.read_text(encoding="utf-8")
         with log.open("a", encoding="utf-8") as file:
+            if existing and not existing.endswith("\n"):
+                file.write("\n")  # a note typed above may not end with a line break
             file.write(f"- {date.today().isoformat()}, {args.group}, grader prompt {prompt_id}, "
                        f"{len(pairs)} conversations: overall {overall:.0%} ({parts})\n")
         print(f"Added a line to {log.name}. Add a note under it saying what you change next.")

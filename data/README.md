@@ -6,16 +6,18 @@ All data files are JSONL: one JSON object per line.
 
 | Field | What it holds |
 | --- | --- |
-| `id` | Short label, e.g. `JUN24-Q05` (exam, then question number) |
-| `exam` | Exam name and date, e.g. `Regents Examination in Algebra I, June 2024` |
+| `id` | Short label, e.g. `JAN26-Q04` (exam, then question number) |
+| `exam` | Exam name and date, e.g. `Regents Examination in Algebra I, January 21, 2026` |
 | `question_number` | Question number on that exam |
 | `item_type` | `multiple_choice` or `constructed_response` |
-| `standard` | Next Generation standard, e.g. `AI-A.REI.3` |
-| `cluster` | Standard cluster, e.g. `A-REI.B` |
+| `standard` | Next Generation standard, e.g. `AI-A.SSE.2` |
+| `cluster` | Standard cluster, e.g. `A-SSE.A` |
 | `problem_text` | The problem, word for word from the exam |
 | `choices` | Multiple choice only: `{"1": "...", "2": "...", "3": "...", "4": "..."}`; otherwise `null` |
 | `correct_answer` | From NYSED's scoring key or rating guide; the choice number for multiple choice |
-| `solution_steps` | Your worked solution |
+| `answer_source` | Which NYSED document the answer came from |
+| `nysed_scorer_notes` | Notes from NYSED's rating guide, where there are any |
+| `solution_steps` | A worked solution |
 | `common_errors` | List of `{"wrong_answer": "...", "mistake": "..."}` |
 | `wrong_work` | A student's attempt showing one common error (used in scenario B) |
 | `source_reference` | `{"exam": "...", "question": 5, "url": "...", "attribution": "..."}` |
