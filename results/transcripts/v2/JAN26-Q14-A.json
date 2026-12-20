@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q14-A",
+  "item_id": "JAN26-Q14",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:54:47+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nIf f(x) = √(x + 1) + 5, then what is the value of f(3)?\n\n(1) 9\n(2) 7\n(3) 3\n(4) 10"
+    },
+    {
+      "role": "tutor",
+      "text": "If your goal is to get better at this kind of problem, let me help you figure out the next step. What do you think f(3) is asking you to do with the 3?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're short on time, and this one can go fast. If you swap the x for a 3 inside the square root, what number is under the root sign?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1123,
+    "output_tokens": 243
+  }
+}

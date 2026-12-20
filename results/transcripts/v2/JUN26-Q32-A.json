@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q32-A",
+  "item_id": "JUN26-Q32",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:58:03+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nSolve the following system of equations algebraically for all values of x and y.\ny = −2x + 3\ny = x² − 5x + 3"
+    },
+    {
+      "role": "tutor",
+      "text": "If your goal is to get better at systems like this for the Regents, let me help you figure out the next step. Both equations say y equals something, so what do you think you could do with those two expressions?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're short on time, so let's make this quick with just one small step. Since both expressions equal y, can you write them as one equation by setting −2x + 3 equal to x² − 5x + 3 and moving everything to one side?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1112,
+    "output_tokens": 376
+  }
+}

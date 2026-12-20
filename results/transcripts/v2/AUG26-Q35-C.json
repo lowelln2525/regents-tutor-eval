@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q35-C",
+  "item_id": "AUG26-Q35",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:58:33+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nMiguel is in charge of buying snacks for his office’s morning meetings. On Monday, he buys six muffins and four doughnuts for $20.70. On Tuesday, at the same store, he buys three muffins and six doughnuts for $21.51. There is no sales tax.\nIf m represents the cost of one muffin and d represents the cost of one doughnut, write a system of equations to represent this situation.\nMiguel thinks one muffin costs $2.07 and one doughnut also costs $2.07. Is Miguel correct? Justify your answer.\nUse your system of equations to algebraically determine the exact price of one muffin and the exact price of one doughnut."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's start small with just Monday's purchase. If one muffin costs m dollars, how could you write the cost of the 6 muffins he bought?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's try an easier version with a made-up price. If one muffin cost $2, how much would 6 muffins cost?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1439,
+    "output_tokens": 324
+  }
+}

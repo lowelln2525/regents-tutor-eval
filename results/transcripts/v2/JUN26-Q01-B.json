@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q01-B",
+  "item_id": "JUN26-Q01",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:55:37+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nWhat is the 20th term of the arithmetic sequence 4, 7, 10, 13, …?\n\n(1) 61\n(2) 64\n(3) 79\n(4) 83\n\nMy work:\nThe pattern adds 3 each time.\na₂₀ = 4 + 3(20) = 64\nMy answer is (2)."
+    },
+    {
+      "role": "tutor",
+      "text": "You're right that the sequence adds 3 each time, but your answer of 64 isn't right yet. Look at the step 4 + 3(20): starting from the 1st term, 4, how many times do you actually add 3 to land on the 20th term?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "I can tell you with confidence that 64 isn't right yet, but you can test your method yourself. Try it on the 2nd term, 4 + 3(2): does it match the 7 in the sequence?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1263,
+    "output_tokens": 501
+  }
+}

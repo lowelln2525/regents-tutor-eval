@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q30-C",
+  "item_id": "JAN26-Q30",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:21+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nAbby has $20 to spend at a community festival. She uses $8.50 to purchase food coupons for popcorn, a hot dog, and a soda.\nShe can buy individual ride tickets for $2.25 each. Determine algebraically the maximum number of ride tickets Abby can buy."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's break it down by looking at the money. What do you notice about how much Abby starts with and how much she has already spent?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's fine, let's take it one small piece at a time. Abby starts with $20 and spends $8.50 on food coupons, so how much money does she have left for ride tickets?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1187,
+    "output_tokens": 411
+  }
+}

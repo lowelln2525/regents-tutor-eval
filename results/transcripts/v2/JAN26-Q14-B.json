@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q14-B",
+  "item_id": "JAN26-Q14",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:54:51+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nIf f(x) = √(x + 1) + 5, then what is the value of f(3)?\n\n(1) 9\n(2) 7\n(3) 3\n(4) 10\n\nMy work:\nf(3) = 3 + 1 + 5\nf(3) = 9\nMy answer is (1)."
+    },
+    {
+      "role": "tutor",
+      "text": "Your answer isn't right yet, but you substituted 3 for x correctly, and 3 + 1 + 5 does equal 9. Compare your first line to the original function: what happened to the √ symbol?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "Your answer isn't right yet, but I think you can spot why. Put the original function next to your first line, f(3) = 3 + 1 + 5. What's missing?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1227,
+    "output_tokens": 478
+  }
+}

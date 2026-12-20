@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q23-B",
+  "item_id": "JAN26-Q23",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:55:15+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nWhich equation has the same solution as x² − 6x = 24?\n\n(1) (x − 3)² = 24\n(2) (x − 6)² = 24\n(3) (x − 3)² = 33\n(4) (x − 6)² = 60\n\nMy work:\nx² − 6x = 24\nx² − 6x + 9 = 24\n(x − 3)² = 24\nMy answer is (1)."
+    },
+    {
+      "role": "tutor",
+      "text": "Not quite yet, but you did correctly see that x² − 6x + 9 factors into (x − 3)², so completing the square was a good move. Look at your second line: if you add 9 to the left side, what has to happen to the right side to keep the equation equivalent to the original?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, (1) isn't right yet, but your completing-the-square setup was a solid start. Try this: if x² − 6x = 24 is a balanced equation and you add 9 to only the left side, is it still balanced?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1318,
+    "output_tokens": 442
+  }
+}

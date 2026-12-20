@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-C",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:33+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nUse the quadratic formula to solve 2x² − 4x − 3 = 0, and express the answer in simplest radical form."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, we can start with what you already know. What do you remember about the quadratic formula, even if it's only part of it?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's make it smaller. The quadratic formula uses three numbers called a, b, and c from the form ax² + bx + c = 0, so in 2x² − 4x − 3 = 0, what do you think a is?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1078,
+    "output_tokens": 439
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q25-C",
+  "item_id": "JAN26-Q25",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:09+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nSolve the equation for x:\n14x = 3(1 + 2x) − 4x"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, we can start with what you notice. Looking at the right side, 3(1 + 2x) − 4x, what do you see that could be simplified?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's take just one small piece. The 3 outside the parentheses in 3(1 + 2x) needs to multiply everything inside, so what do you get when you multiply 3 by 1 and by 2x?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1061,
+    "output_tokens": 382
+  }
+}

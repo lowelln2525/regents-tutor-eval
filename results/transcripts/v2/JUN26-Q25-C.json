@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q25-C",
+  "item_id": "JUN26-Q25",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:47+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nExpress the product of (1 − 2x) and (3 − 5x) as a polynomial in standard form."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, we can figure out a starting point together. The word \"product\" is a big clue here: what operation does it tell you to do with (1 − 2x) and (3 − 5x)?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No worries, let's make it smaller: \"product\" means we multiply, so the problem is (1 − 2x)(3 − 5x). Have you learned a method for multiplying two binomials, like FOIL or the box method?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1082,
+    "output_tokens": 449
+  }
+}

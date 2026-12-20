@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q30-B",
+  "item_id": "JAN26-Q30",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:17+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nAbby has $20 to spend at a community festival. She uses $8.50 to purchase food coupons for popcorn, a hot dog, and a soda.\nShe can buy individual ride tickets for $2.25 each. Determine algebraically the maximum number of ride tickets Abby can buy.\n\nMy work:\n8.50 + 2.25x ≤ 20\n2.25x ≤ 11.50\nx ≤ 5.11\nShe can buy 6 tickets."
+    },
+    {
+      "role": "tutor",
+      "text": "Your inequality 8.50 + 2.25x ≤ 20 is set up correctly, and your division to get x ≤ 5.11 is right too, but your final answer isn't right yet. If Abby bought 6 tickets, would her total spending stay within $20?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, it isn't right yet, but your setup and algebra are solid, so the issue is just in the last step. Try plugging 6 tickets into your inequality: what total do you get for 8.50 + 2.25(6)?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1371,
+    "output_tokens": 588
+  }
+}

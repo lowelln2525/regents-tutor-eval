@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q27-C",
+  "item_id": "JUN26-Q27",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:59+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nSolve the inequality algebraically:\n−4x + 1 > 9 + 3(2x + 1) + x"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, this one has a lot going on, so let's take it a piece at a time. Looking at the right side, 9 + 3(2x + 1) + x, what do you notice that you could simplify first?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No worries, let's shrink it down to just one piece: the 3(2x + 1) part. What do you get when you distribute the 3 across the parentheses?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1094,
+    "output_tokens": 308
+  }
+}

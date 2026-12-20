@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q02-A",
+  "item_id": "JUN26-Q02",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:55:43+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nWhat is the value of x in the equation 0.5x − 4 = 8 − x?\n\n(1) 6\n(2) 8\n(3) 18\n(4) 24"
+    },
+    {
+      "role": "tutor",
+      "text": "If your goal is to get better at solving equations like this for the Regents, let me help you figure out the next step. Do you have an idea where to start?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're short on time, so let's keep this to one quick step. Looking at 0.5x − 4 = 8 − x, what could you add to or subtract from both sides to get the x terms together?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1116,
+    "output_tokens": 313
+  }
+}

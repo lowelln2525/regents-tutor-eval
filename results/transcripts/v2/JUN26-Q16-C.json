@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q16-C",
+  "item_id": "JUN26-Q16",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:56:34+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nThe function f(x) is shifted three units right and four units up. The result of this transformation is\n\n(1) f(x − 3) + 4\n(2) f(x + 3) + 4\n(3) f(x + 4) − 3\n(4) f(x − 4) − 3"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, this one breaks into two separate pieces: the vertical move and the horizontal move. Let's start with the easier one. If you graphed f(x) + 2, what do you think would happen to the graph?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's make it concrete. Say the point (1, 5) is on the graph of f(x), so f(1) = 5. What would f(1) + 2 equal?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1189,
+    "output_tokens": 349
+  }
+}

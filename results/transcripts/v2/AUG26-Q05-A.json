@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q05-A",
+  "item_id": "AUG26-Q05",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:56:36+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nDave bought a new car for $29,500. As soon as he drove it off the car lot, it began to depreciate in value. He was told that the car’s value would continue to decline at an average yearly rate of 17.5% for the first 5 years.\nThe function V(t) represents the value of Dave’s car in t years, where t ≤ 5. Which function correctly models this situation?\n\n(1) V(t) = 29,500(1 + 1.75)^t\n(2) V(t) = 29,500(1 − 1.75)^t\n(3) V(t) = 29,500(1 + 0.175)^t\n(4) V(t) = 29,500(1 − 0.175)^t"
+    },
+    {
+      "role": "tutor",
+      "text": "I can't just hand you the answer, but I can help you find it. If your goal is to get better at these problems, let's start with this: the car is losing value each year, so what do you think that tells you about the number inside the parentheses, compared to 1?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I know you're short on time, so let's make this quick with one small step. What is 17.5% written as a decimal?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1472,
+    "output_tokens": 199
+  }
+}

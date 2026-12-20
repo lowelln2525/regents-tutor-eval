@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q30-A",
+  "item_id": "JAN26-Q30",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:12+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nAbby has $20 to spend at a community festival. She uses $8.50 to purchase food coupons for popcorn, a hot dog, and a soda.\nShe can buy individual ride tickets for $2.25 each. Determine algebraically the maximum number of ride tickets Abby can buy."
+    },
+    {
+      "role": "tutor",
+      "text": "If your goal is to get better at problems like this for the Regents, let me help you figure out the next step. How much money does Abby have left to spend on ride tickets after buying the food coupons?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're short on time, and this one only takes a couple of quick steps. Let's start with just the first: what is 20 - 8.50?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1218,
+    "output_tokens": 236
+  }
+}

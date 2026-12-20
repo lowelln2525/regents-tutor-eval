@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q23-A",
+  "item_id": "AUG26-Q23",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:56:49+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nWhen factored completely, x⁴ − 5x³ − 36x² is\n\n(1) x(x³ − 5x² − 36x)\n(2) x²(x² − 5x − 36)\n(3) x²(x − 9)(x + 4)\n(4) (x² − 9)(x² + 4)"
+    },
+    {
+      "role": "tutor",
+      "text": "If your goal is to get better at factoring so you can handle these on the Regents, let me help you find the next step. Looking at x⁴, 5x³, and 36x², what do you notice that all three terms have in common?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're short on time, and this can go fast if we take it one small step at a time. Looking at x⁴, x³, and x², what's the smallest power of x that shows up in all three terms?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1229,
+    "output_tokens": 262
+  }
+}

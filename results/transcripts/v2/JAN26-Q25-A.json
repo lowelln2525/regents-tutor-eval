@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q25-A",
+  "item_id": "JAN26-Q25",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:00+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nSolve the equation for x:\n14x = 3(1 + 2x) − 4x"
+    },
+    {
+      "role": "tutor",
+      "text": "If your goal is to get better at solving equations like this, let me help you figure out the next step. Looking at the right side, 3(1 + 2x) − 4x, what do you think you could do first to simplify it?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're short on time, and this can go quickly if we take one tiny step. What do you get when you multiply 3 by each term inside (1 + 2x)?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1091,
+    "output_tokens": 273
+  }
+}

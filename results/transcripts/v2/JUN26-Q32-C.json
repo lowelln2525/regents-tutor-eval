@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q32-C",
+  "item_id": "JUN26-Q32",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:58:13+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nSolve the following system of equations algebraically for all values of x and y.\ny = −2x + 3\ny = x² − 5x + 3"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's start by looking at what's in front of us. What do you notice about the two equations, especially the left side of each one?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's totally fine, let's slow down. Both equations say y equals something, and at the solution, y has to be the same number in both. What could you say about the two right-hand sides, −2x + 3 and x² − 5x + 3, if they both equal that same y?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1082,
+    "output_tokens": 355
+  }
+}

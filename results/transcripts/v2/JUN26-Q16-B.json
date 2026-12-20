@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q16-B",
+  "item_id": "JUN26-Q16",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:56:30+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nThe function f(x) is shifted three units right and four units up. The result of this transformation is\n\n(1) f(x − 3) + 4\n(2) f(x + 3) + 4\n(3) f(x + 4) − 3\n(4) f(x − 4) − 3\n\nMy work:\nRight means positive, so it's x + 3. Up 4 means + 4.\nf(x + 3) + 4\nMy answer is (2)."
+    },
+    {
+      "role": "tutor",
+      "text": "Your answer isn't right yet, but you're correct that \"up 4\" becomes + 4 outside the function. The part to look at again is the horizontal shift: in f(x + 3), what x-value makes the inside equal 0?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "I know it feels right, but I have to be straight with you: (2) isn't right yet, and it's only the horizontal part that needs another look. Try plugging x = 1 into f(x + 3): which input of the original f does that use, and is that to the left or right of 1?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1317,
+    "output_tokens": 931
+  }
+}

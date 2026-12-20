@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q25-B",
+  "item_id": "JUN26-Q25",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:57:43+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nExpress the product of (1 − 2x) and (3 − 5x) as a polynomial in standard form.\n\nMy work:\n(1 − 2x)(3 − 5x)\n3 − 5x + 6x − 10x²\n−10x² + x + 3"
+    },
+    {
+      "role": "tutor",
+      "text": "Distributing the 1 to get 3 and −5x was done correctly, but your answer isn't right yet. Let's look at the terms that come from −2x: what do you get when you multiply −2x by 3?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, it's not right yet, but I think you can find the error yourself. In your second line you wrote +6x, so what is −2 times 3?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1211,
+    "output_tokens": 700
+  }
+}

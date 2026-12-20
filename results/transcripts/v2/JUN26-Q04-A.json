@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q04-A",
+  "item_id": "JUN26-Q04",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:55:55+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nA function is defined by the following set of points:\n{(3, −4), (−4, 3), (1, 1), (x, 2)}\nWhat is a possible value for x?\n\n(1) 1\n(2) 2\n(3) 3\n(4) −4"
+    },
+    {
+      "role": "tutor",
+      "text": "If your goal is to get better at questions like this, let me help you find the next step instead of just handing over the answer. What do you remember about the rule a set of points has to follow to be a function?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're short on time, so let's make this quick with one small step. Looking at the three points already listed, what are their first numbers (the x-values)?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1176,
+    "output_tokens": 303
+  }
+}

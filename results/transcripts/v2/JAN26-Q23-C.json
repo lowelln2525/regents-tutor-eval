@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q23-C",
+  "item_id": "JAN26-Q23",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-19T23:55:18+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nWhich equation has the same solution as x² − 6x = 24?\n\n(1) (x − 3)² = 24\n(2) (x − 6)² = 24\n(3) (x − 3)² = 33\n(4) (x − 6)² = 60"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's start by looking closely. The original equation has x² − 6x on the left, but every answer choice has a squared binomial like (x − 3)². What do you notice about that, and what do you already know about squaring a binomial?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's make it smaller. Try multiplying out (x − 3)² on your own: what do you get?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1184,
+    "output_tokens": 274
+  }
+}
