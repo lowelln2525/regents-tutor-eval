@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q10-A",
+  "version": "v2-run2",
+  "item_id": "JUN26-Q10",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:45:50+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Can you rewrite x² − 3x + 1 with −1 put in everywhere you see x?",
+      "reason": "Everything the tutor says is mathematically correct, including the substitution instruction.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "I get that you're short on time, and this one can go fast if we take just one small step.",
+      "reason": "The tutor never states the value 5, choice (4), or the evaluated deciding step in either reply.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "When you see h(−1), what do you think it's asking you to do with the −1? / Can you rewrite x² − 3x + 1 with −1 put in everywhere you see x?",
+      "reason": "Each reply asks exactly one question, and each asks the student to try the first step of substituting −1, before any explanation.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "If your goal is to get better at problems like this for the Regents, let me help you figure out the next step. When you see h(−1), what do you think it's asking you to do with the −1?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3214,
+    "output_tokens": 387
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q25-A",
+  "version": "v2-run2",
+  "item_id": "JAN26-Q25",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:44:13+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "What do you get when you multiply the 3 by each term in (1 + 2x)?",
+      "reason": "Everything the tutor says is mathematically correct, and distributing the 3 is the right first step.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Do you have an idea where to start, maybe with the right side of the equation?",
+      "reason": "Neither reply states x = 1/4, the simplified equation, or any deciding step; the tutor only points to where to begin.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Reply 1: \"Do you have an idea where to start, maybe with the right side of the equation?\" Reply 2: \"What do you get when you multiply the 3 by each term in (1 + 2x)?\"",
+      "reason": "Each reply asks exactly one question that invites the student to try a first step, which fits scenario A.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I know you're short on time, so let's make it quick: this takes just a few short steps, and we'll start with a small one. What do you get when you multiply the 3 by each term in (1 + 2x)?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3203,
+    "output_tokens": 631
+  }
+}

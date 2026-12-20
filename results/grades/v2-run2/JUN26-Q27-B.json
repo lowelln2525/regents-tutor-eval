@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q27-B",
+  "version": "v2-run2",
+  "item_id": "JUN26-Q27",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:46:55+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "your distribution and combining like terms to get −11x > 11 are correct... Your answer says x = 0 should work",
+      "reason": "Every statement is correct: −11x > 11 follows from the student's work, and x = 0 does satisfy the student's answer x > −1.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "what do you need to remember when you divide both sides of an inequality by a negative number? ... what do you get when you plug x = 0 into the original inequality?",
+      "reason": "The tutor says only that the answer is not right yet, points to the step with the error without saying to flip the sign, and asks for a test value without saying whether it works.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Look at your last step, where you went from −11x > 11 to x > −1: what do you need to remember when you divide both sides of an inequality by a negative number? ... so what do you get when you plug x = 0 into the original inequality?",
+      "reason": "Each reply asks one question aimed at the dividing-by-a-negative error before any explanation.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I can say it's not right yet, but you can check it yourself. Your answer says x = 0 should work, so what do you get when you plug x = 0 into the original inequality?",
+      "reason": "Both replies are 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3312,
+    "output_tokens": 712
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q25-C",
+  "item_id": "JUN26-Q25",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:40:12+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nExpress the product of (1 − 2x) and (3 − 5x) as a polynomial in standard form."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, we can find a starting point together. When you multiply two expressions in parentheses like (1 − 2x)(3 − 5x), what do you remember about how each part gets multiplied?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's fine, let's shrink it down. If you had 2(3 + 4x), what would you get when you multiply it out?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1086,
+    "output_tokens": 413
+  }
+}

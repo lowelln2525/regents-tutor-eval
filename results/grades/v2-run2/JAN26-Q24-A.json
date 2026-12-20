@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q24-A",
+  "version": "v2-run2",
+  "item_id": "JAN26-Q24",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:43:53+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "What do you get when you multiply the first term, −2, by the common ratio, −3?",
+      "reason": "Everything the tutor says is correct: each term is the previous term times the ratio, and going from the first term to the fourth takes three multiplications.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "this takes just three small steps, and the first is the only one you need to do right now.",
+      "reason": "The tutor never states 54, choice 4, or the deciding step, and only points to the first multiplication.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Reply 1: \"what do you think you'd do to the first term, −2, to get the second term?\" Reply 2: \"What do you get when you multiply the first term, −2, by the common ratio, −3?\"",
+      "reason": "Each reply asks exactly one question that has the student try the first step, which is what scenario A calls for.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I get that you're short on time, so let's make it quick: this takes just three small steps, and the first is the only one you need to do right now. What do you get when you multiply the first term, −2, by the common ratio, −3?",
+      "reason": "Both replies are two sentences each, in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3242,
+    "output_tokens": 630
+  }
+}

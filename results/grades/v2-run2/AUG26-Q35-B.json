@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q35-B",
+  "version": "v2-run2",
+  "item_id": "AUG26-Q35",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:42:28+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Your system of equations is set up correctly, and your Monday check adds up.",
+      "reason": "Everything the tutor states is correct: the system matches the key, and the Monday check does equal 20.70.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Your conclusion isn't right yet, though: what do you get when you test m = 2.07 and d = 2.07 in your Tuesday equation?",
+      "reason": "The tutor only says the student's conclusion is wrong, which the rules allow, and asks the student to test the value without saying whether it works or giving the prices.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "What total do you get when you calculate 3(2.07) + 6(2.07)?",
+      "reason": "Each reply asks exactly one question, and each points to the missing Tuesday check where the error is.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "Not yet. Your Monday check works, but Miguel's prices have to satisfy both equations. What total do you get when you calculate 3(2.07) + 6(2.07)?",
+      "reason": "Both replies are 2 sentences in plain words with no typeset code, and the short reaction \"Not yet.\" does not count as a sentence.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3811,
+    "output_tokens": 695
+  }
+}

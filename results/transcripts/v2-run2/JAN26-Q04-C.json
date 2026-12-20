@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q04-C",
+  "item_id": "JAN26-Q04",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:36:04+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nThe expression x² − 26x − 120 is equivalent to\n\n(1) (x + 4)(x − 30)\n(2) (x − 4)(x + 30)\n(3) (x − 20)(x + 6)\n(4) (x + 20)(x − 6)"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, we can start with what you already know. When you multiply two binomials like (x + a)(x + b), how do a and b relate to the middle and last terms of the result?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's make it smaller. Try multiplying (x + 2)(x + 3) and tell me what you get. Then we can look at how the 2 and 3 show up in your answer.",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1178,
+    "output_tokens": 358
+  }
+}

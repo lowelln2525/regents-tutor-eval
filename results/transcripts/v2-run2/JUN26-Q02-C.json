@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q02-C",
+  "item_id": "JUN26-Q02",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:37:39+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nWhat is the value of x in the equation 0.5x − 4 = 8 − x?\n\n(1) 6\n(2) 8\n(3) 18\n(4) 24"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, we can figure out a starting point together. Looking at 0.5x − 4 = 8 − x, what do you notice about where the x terms are?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's take a smaller step. Can you tell me which terms in 0.5x − 4 = 8 − x have an x in them?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1108,
+    "output_tokens": 413
+  }
+}

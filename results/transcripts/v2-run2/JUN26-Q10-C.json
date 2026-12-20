@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q10-C",
+  "item_id": "JUN26-Q10",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:38:15+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nA function is defined as h(x) = x² − 3x + 1. What is the value of h(−1)?\n\n(1) 1\n(2) 2\n(3) 3\n(4) 5"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's start with what the notation is telling us. When you see h(−1), what do you think the −1 inside the parentheses is asking you to do with the function h(x) = x² − 3x + 1?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No problem, let's try a simpler one first. If f(x) = x + 5, what do you think f(2) would equal?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1136,
+    "output_tokens": 356
+  }
+}

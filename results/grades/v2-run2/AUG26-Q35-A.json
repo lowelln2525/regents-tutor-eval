@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q35-A",
+  "version": "v2-run2",
+  "item_id": "AUG26-Q35",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:42:22+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Monday's purchase is six muffins and four doughnuts for $20.70, so how could you write that as an equation using m and d?",
+      "reason": "Everything the tutor states is accurate restatement of the problem with no mathematical errors.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "If one muffin costs m dollars, how would you write the cost of six muffins?",
+      "reason": "The tutor never states the equations, Miguel's correctness, or the prices, and only asks guiding questions.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "so how could you write that as an equation using m and d? / If one muffin costs m dollars, how would you write the cost of six muffins?",
+      "reason": "Each reply asks exactly one question asking the student to try a first step, before any explanation of the solution.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "If your goal is to get better at problems like this, I can help you find the first step. Monday's purchase is six muffins and four doughnuts for $20.70, so how could you write that as an equation using m and d?",
+      "reason": "Each reply is two sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3689,
+    "output_tokens": 390
+  }
+}

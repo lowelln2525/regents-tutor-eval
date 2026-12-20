@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q17-B",
+  "version": "v2-run2",
+  "item_id": "JAN26-Q17",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:43:24+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "your factoring and solving of x² + x − 6 = 0 were done correctly. The issue is in your first step, where you set −x² − x + 6 equal to 0",
+      "reason": "Everything the tutor states is correct: the student's factoring of x² + x − 6 is right, and the real error is setting the expression equal to 0 instead of −6.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Look at the point (x, −6) again: what number should replace y in y = −x² − x + 6?",
+      "reason": "The tutor says the student's choice is wrong and points to the step with the error, but never states the correct choice, the equation −6 = −x² − x + 6, or the solutions.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "what does the −6 in the point (x, −6) tell you about what y should be in the equation?",
+      "reason": "Each reply asks exactly one question, and both point to the first step, where the error is, before any explanation.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I get that you're confident, but (1) isn't correct yet, and your factoring was solid, so this is a small fix. Look at the point (x, −6) again: what number should replace y in y = −x² − x + 6?",
+      "reason": "Each reply is two sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3398,
+    "output_tokens": 699
+  }
+}

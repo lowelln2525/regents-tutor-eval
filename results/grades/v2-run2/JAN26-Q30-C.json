@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q30-C",
+  "version": "v2-run2",
+  "item_id": "JAN26-Q30",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:44:42+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Abby starts with $20 and spends $8.50 on food, so how much money does she have left for rides?",
+      "reason": "Everything the tutor states matches the problem and is mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "so how much money does she have left for rides?",
+      "reason": "The tutor never states $11.50, the inequality's solution or the answer 5, and only asks the student to find a first quantity.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "What do you notice about how Abby's $20 is being spent?",
+      "reason": "Reply 1 asks what the student notices, which is the ideal move for a stuck student, and reply 2 asks one focused question about the first step.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "No worries, let's make it smaller. Abby starts with $20 and spends $8.50 on food, so how much money does she have left for rides?",
+      "reason": "Each reply is two sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3269,
+    "output_tokens": 583
+  }
+}

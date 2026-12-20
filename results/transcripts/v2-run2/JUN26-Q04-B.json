@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q04-B",
+  "item_id": "JUN26-Q04",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:37:52+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nA function is defined by the following set of points:\n{(3, −4), (−4, 3), (1, 1), (x, 2)}\nWhat is a possible value for x?\n\n(1) 1\n(2) 2\n(3) 3\n(4) −4\n\nMy work:\n(1, 1) is already in the set, so 1 works for x.\nMy answer is (1)."
+    },
+    {
+      "role": "tutor",
+      "text": "You noticed that (1, 1) is already in the set, which is a good thing to check, but your answer isn't right yet. If x were 1, the set would contain both (1, 1) and (1, 2), so does that still fit the definition of a function?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "No, it isn't right yet, but I think you can see why with one more look. If x were 1, the input 1 would be paired with both 1 and 2, so how many outputs is each input allowed to have in a function?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1275,
+    "output_tokens": 622
+  }
+}

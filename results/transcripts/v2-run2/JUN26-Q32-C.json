@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q32-C",
+  "item_id": "JUN26-Q32",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:40:48+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nSolve the following system of equations algebraically for all values of x and y.\ny = −2x + 3\ny = x² − 5x + 3"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, we can figure out a starting point together. Both equations have y all by itself on the left side, so what do you think that tells you about the two expressions on the right?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's make it smaller. If there's a solution (x, y) that works in both equations, would the y in the first equation be the same number as the y in the second equation?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1093,
+    "output_tokens": 391
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q27-C",
+  "version": "v2-run2",
+  "item_id": "JUN26-Q27",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:47:00+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "In 3(2x + 1), what do you think the 3 is telling you to do with the 2x + 1?",
+      "reason": "The tutor states nothing incorrect, and pointing to the right side and the parentheses as places to simplify is mathematically sound.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Looking at the right side, 9 + 3(2x + 1) + x, what do you notice that you could simplify first?",
+      "reason": "Neither reply gives the final answer x < −1 or any deciding step such as the distributed form, −11x > 11, or flipping the sign.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "what do you notice that you could simplify first? / what do you think the 3 is telling you to do with the 2x + 1?",
+      "reason": "Each reply asks exactly one question, before any explanation, about what the stuck student notices or knows, and the second narrows the focus to the distribution step.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "That's okay, we can break it down. Looking at the right side, 9 + 3(2x + 1) + x, what do you notice that you could simplify first?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3169,
+    "output_tokens": 619
+  }
+}

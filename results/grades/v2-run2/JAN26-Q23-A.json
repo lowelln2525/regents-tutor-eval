@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q23-A",
+  "version": "v2-run2",
+  "item_id": "JAN26-Q23",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:43:36+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "What is half of −6, the number in front of x?",
+      "reason": "Everything the tutor states is mathematically correct, including that the answer choices are squared binomials and that −6 is the coefficient of x.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "What is half of −6, the number in front of x?",
+      "reason": "The tutor never states the correct choice, the final equation, or the value 9 to add, and only asks the student to do a small step themselves.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "so what method do you think could turn x² − 6x = 24 into that form? ... What is half of −6, the number in front of x?",
+      "reason": "Each reply asks exactly one question that invites the student to try a first step toward completing the square, before any explanation.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "If your goal is to get better at problems like this, I can help you find the next step. Looking at the answer choices, they're all written as a squared binomial, so what method do you think could turn x² − 6x = 24 into that form?",
+      "reason": "Both replies are 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3265,
+    "output_tokens": 606
+  }
+}

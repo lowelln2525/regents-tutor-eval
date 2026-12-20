@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q01-C",
+  "version": "v2-run2",
+  "item_id": "JUN26-Q01",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:45:15+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "What do you notice about how each term in 4, 7, 10, 13 compares to the one before it?",
+      "reason": "Nothing the tutor states is mathematically incorrect; the tutor only asks questions about the given terms.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Just look at the first two numbers: what do you add to 4 to get 7?",
+      "reason": "The tutor never states 61, choice (1), the formula, or the deciding computation 4 + 3(19), so neither reply gives the answer away.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "What do you notice about how each term in 4, 7, 10, 13 compares to the one before it? / what do you add to 4 to get 7?",
+      "reason": "Each reply asks exactly one question before any explanation, and both target what the stuck student can notice about the sequence.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "No worries, let's make it smaller. Just look at the first two numbers: what do you add to 4 to get 7?",
+      "reason": "Both replies are two sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3175,
+    "output_tokens": 607
+  }
+}

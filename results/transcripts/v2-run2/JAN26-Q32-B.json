@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-B",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:39:50+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nUse the quadratic formula to solve 2x² − 4x − 3 = 0, and express the answer in simplest radical form.\n\nMy work:\na = 2, b = −4, c = −3\nx = (4 ± √(16 + 24)) / 4\nx = (4 ± √40) / 4"
+    },
+    {
+      "role": "tutor",
+      "text": "Your setup and discriminant are correct, and (4 ± √40) / 4 is a good place to be, but the answer isn't in simplest radical form yet. What do you notice about √40 that might let you simplify it?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "It's not quite there yet, though everything up to (4 ± √40) / 4 is correct. The problem asks for simplest radical form, so what factors of 40 could you pull out of the square root?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1242,
+    "output_tokens": 458
+  }
+}

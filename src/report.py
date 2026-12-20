@@ -298,6 +298,11 @@ def build_chart(versions, rows_by_version, grader_model: str) -> None:
                frameon=False, fontsize=9, labelcolor=INK_2, handlelength=1.2, columnspacing=1.2)
 
     fig.subplots_adjust(left=0.045, right=0.965, top=1 - 0.78 / fig_height, bottom=0.4 / fig_height)
+    # Widen the left margin to fit the longest version name, so labels like v2-run2 aren't cut off
+    fig.canvas.draw()
+    label_width = max(label.get_window_extent().width for label in ax.get_yticklabels())
+    left = (label_width + 14) / fig.bbox.width + 0.02
+    fig.subplots_adjust(left=max(0.045, left))
     fig.savefig(CHART_FILE, facecolor="#ffffff")
     plt.close(fig)
 

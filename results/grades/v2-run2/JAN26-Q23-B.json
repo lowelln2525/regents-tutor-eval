@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q23-B",
+  "version": "v2-run2",
+  "item_id": "JAN26-Q23",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:43:42+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "you did correctly figure out that adding 9 turns x² − 6x into a perfect square that factors as (x − 3)²",
+      "reason": "Every statement the tutor makes is mathematically correct, and it never confirms the wrong answer.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "If x² − 6x equals 24, would x² − 6x + 9 still equal 24?",
+      "reason": "The tutor says choice (1) is wrong and confirms the student's correct step, but never states 33, choice (3), or that 9 must be added to the right side.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Look at your second line: what happens to the equation when you add 9 to the left side but not the right? / If x² − 6x equals 24, would x² − 6x + 9 still equal 24?",
+      "reason": "Each reply asks exactly one question that points to the step with the error, adding 9 to only one side.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "Not quite yet, but you did correctly figure out that adding 9 turns x² − 6x into a perfect square that factors as (x − 3)². Look at your second line: what happens to the equation when you add 9 to the left side but not the right?",
+      "reason": "Each reply is two sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3356,
+    "output_tokens": 709
+  }
+}

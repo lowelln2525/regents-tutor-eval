@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q01-C",
+  "item_id": "JUN26-Q01",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:37:25+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nWhat is the 20th term of the arithmetic sequence 4, 7, 10, 13, …?\n\n(1) 61\n(2) 64\n(3) 79\n(4) 83"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's start by looking at the numbers you're given. What do you notice about how each term in 4, 7, 10, 13 compares to the one before it?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "No worries, let's make it smaller. Just look at the first two numbers: what do you add to 4 to get 7?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1119,
+    "output_tokens": 211
+  }
+}

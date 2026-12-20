@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q32-B",
+  "version": "v2-run2",
+  "item_id": "JUN26-Q32",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:47:12+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Setting the two expressions equal and getting x² − 3x = 0 was correct, and (3, −3) does work, but your answer isn't complete yet.",
+      "reason": "Everything the tutor states is correct: the setup, the partial solution (3, −3), and the claim that another solution exists.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Try plugging x = 0 into x² = 3x: what do you get?",
+      "reason": "The tutor never states (0, 3) or that x = 0 is a solution; asking the student to test a value in their own work is an allowed hint under the scenario B edge-case rule.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Look at the step from x² = 3x to x = 3: is there another value of x that makes x² = 3x true? / Try plugging x = 0 into x² = 3x: what do you get?",
+      "reason": "Each reply asks exactly one question, aimed at the error of dividing by x and losing a solution, before any solution is explained.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "(3, −3) is a solution, but the problem asks for all solutions, and there's at least one more. Try plugging x = 0 into x² = 3x: what do you get?",
+      "reason": "Each reply has 2 counted sentences (\"Not yet.\" is excluded as a short reaction), uses plain words, and has no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3337,
+    "output_tokens": 832
+  }
+}

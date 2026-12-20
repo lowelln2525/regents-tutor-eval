@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q04-B",
+  "version": "v2-run2",
+  "item_id": "JAN26-Q04",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:42:48+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "you did correctly find that 4 and 30 are the factor pair of 120 that are 26 apart",
+      "reason": "Everything the tutor states is correct: 4 and 30 multiply to 120 and differ by 26, and (2) is indeed wrong.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Your answer isn't right yet, but you did correctly find that 4 and 30 are the factor pair of 120 that are 26 apart.",
+      "reason": "The tutor says the answer is wrong and confirms a correct step in the student's own work, which the rubric allows, but never names choice (1), the signs, or the factors.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "what should your two numbers multiply to and add to, given those negative signs? ... When you expand (x − 4)(x + 30), what middle term do you get?",
+      "reason": "Each reply asks a single question aimed at the sign error in the student's work, before any explanation of the solution.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I understand you're confident, but the answer is still not right yet, and you can check it yourself by multiplying it back out. When you expand (x − 4)(x + 30), what middle term do you get?",
+      "reason": "Each reply is two sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3394,
+    "output_tokens": 677
+  }
+}

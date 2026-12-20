@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q17-B",
+  "item_id": "JAN26-Q17",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:36:34+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nThe point (x, −6) lies on the graph of a parabola whose equation is y = −x² − x + 6. The value of x can be\n\n(1) −3 or 2\n(2) −4 or 3\n(3) 3, only\n(4) −4, only\n\nMy work:\n−x² − x + 6 = 0\nx² + x − 6 = 0\n(x + 3)(x − 2) = 0\nx = −3 or x = 2\nMy answer is (1)."
+    },
+    {
+      "role": "tutor",
+      "text": "Your answer isn't right yet, but your factoring and solving of x² + x − 6 = 0 were done correctly. The issue is in your first step, where you set −x² − x + 6 equal to 0: what does the −6 in the point (x, −6) tell you about what y should be in the equation?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're confident, but (1) isn't correct yet, and your factoring was solid, so this is a small fix. Look at the point (x, −6) again: what number should replace y in y = −x² − x + 6?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1361,
+    "output_tokens": 680
+  }
+}

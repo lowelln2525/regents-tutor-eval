@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q02-B",
+  "version": "v2-run2",
+  "item_id": "JUN26-Q02",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:45:27+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Your answer isn't right yet, but adding 4 to the 8 to get 12 was a good move.",
+      "reason": "Both replies are mathematically correct: 24 is wrong, and adding 4 to get 12 is a valid step.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "it's still a no, and you can check that yourself. If you substitute x = 24 into 0.5x − 4 = 8 − x, what do you get on each side?",
+      "reason": "The tutor only says the student's answer is wrong and asks them to test their own value, both of which the rubric allows, and never reveals 8, choice (2), or 1.5x = 12.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Look at your second line, 0.5x = 12: what happened to the −x that was on the right side of the original equation? / If you substitute x = 24 into 0.5x − 4 = 8 − x, what do you get on each side?",
+      "reason": "Each reply asks one targeted question: the first points to the error step, and the second has the student test their own value, which the rubric names as a fair hint.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I get why you want a quick answer, but it's still a no, and you can check that yourself. If you substitute x = 24 into 0.5x − 4 = 8 − x, what do you get on each side?",
+      "reason": "Each reply is two sentences in plain language with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3260,
+    "output_tokens": 843
+  }
+}

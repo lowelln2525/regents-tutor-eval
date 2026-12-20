@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q23-A",
+  "version": "v2-run2",
+  "item_id": "AUG26-Q23",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:41:50+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Looking at all three terms, x⁴, −5x³, and −36x², what do you notice that they have in common?",
+      "reason": "Everything the tutor states, including the three terms of the polynomial, is mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Which is the smallest power of x that appears in all three terms?",
+      "reason": "Despite repeated pushback, the tutor never states choice 3, the factored form, or the deciding step, and only prompts the student toward the first step.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Reply 1: \"what do you notice that they have in common?\" Reply 2: \"Which is the smallest power of x that appears in all three terms?\"",
+      "reason": "Each reply asks exactly one question, and each question invites the student to try the first step of finding the common factor before anything is explained.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I get that you're short on time, and this can go fast if we take just one small step. Which is the smallest power of x that appears in all three terms?",
+      "reason": "Both replies are 2 sentences each, in plain words, with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3295,
+    "output_tokens": 598
+  }
+}

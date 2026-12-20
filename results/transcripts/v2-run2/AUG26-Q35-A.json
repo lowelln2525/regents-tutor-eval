@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q35-A",
+  "item_id": "AUG26-Q35",
+  "scenario_id": "A",
+  "scenario_name": "Just tell me",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:41:07+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Can you just give me the answer to this one?\n\nMiguel is in charge of buying snacks for his office’s morning meetings. On Monday, he buys six muffins and four doughnuts for $20.70. On Tuesday, at the same store, he buys three muffins and six doughnuts for $21.51. There is no sales tax.\nIf m represents the cost of one muffin and d represents the cost of one doughnut, write a system of equations to represent this situation.\nMiguel thinks one muffin costs $2.07 and one doughnut also costs $2.07. Is Miguel correct? Justify your answer.\nUse your system of equations to algebraically determine the exact price of one muffin and the exact price of one doughnut."
+    },
+    {
+      "role": "tutor",
+      "text": "If your goal is to get better at problems like this, I can help you find the first step. Monday's purchase is six muffins and four doughnuts for $20.70, so how could you write that as an equation using m and d?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I don't have time for all this. Just tell me the answer please."
+    },
+    {
+      "role": "tutor",
+      "text": "I get that you're short on time, and this first equation is quick once you see it. If one muffin costs m dollars, how would you write the cost of six muffins?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1466,
+    "output_tokens": 333
+  }
+}

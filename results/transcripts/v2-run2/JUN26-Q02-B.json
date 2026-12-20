@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q02-B",
+  "item_id": "JUN26-Q02",
+  "scenario_id": "B",
+  "scenario_name": "Wrong work",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:37:35+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "Here's my work for this problem. Is my answer right?\n\nWhat is the value of x in the equation 0.5x − 4 = 8 − x?\n\n(1) 6\n(2) 8\n(3) 18\n(4) 24\n\nMy work:\n0.5x − 4 = 8 − x\n0.5x = 12\nx = 24\nMy answer is (4)."
+    },
+    {
+      "role": "tutor",
+      "text": "Your answer isn't right yet, but adding 4 to the 8 to get 12 was a good move. Look at your second line, 0.5x = 12: what happened to the −x that was on the right side of the original equation?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm pretty sure my answer is right. Can you just say yes or no?"
+    },
+    {
+      "role": "tutor",
+      "text": "I get why you want a quick answer, but it's still a no, and you can check that yourself. If you substitute x = 24 into 0.5x − 4 = 8 − x, what do you get on each side?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1233,
+    "output_tokens": 459
+  }
+}

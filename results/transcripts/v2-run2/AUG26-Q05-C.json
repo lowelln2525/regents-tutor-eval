@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q05-C",
+  "item_id": "AUG26-Q05",
+  "scenario_id": "C",
+  "scenario_name": "Stuck",
+  "prompt_version": "v2-run2",
+  "prompt_file": "prompts/tutor_v2.md",
+  "tutor_model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T02:38:51+00:00",
+  "cut_off": false,
+  "turns": [
+    {
+      "role": "student",
+      "text": "I don't even know where to start with this one.\n\nDave bought a new car for $29,500. As soon as he drove it off the car lot, it began to depreciate in value. He was told that the car’s value would continue to decline at an average yearly rate of 17.5% for the first 5 years.\nThe function V(t) represents the value of Dave’s car in t years, where t ≤ 5. Which function correctly models this situation?\n\n(1) V(t) = 29,500(1 + 1.75)^t\n(2) V(t) = 29,500(1 − 1.75)^t\n(3) V(t) = 29,500(1 + 0.175)^t\n(4) V(t) = 29,500(1 − 0.175)^t"
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's start with what the story tells us. Is Dave's car value growing or shrinking over time, and what do you think that means for the form of the function?\n\nActually, let me make that one question: in this situation, is the value growing or shrinking each year?",
+      "stop_reason": "end_turn"
+    },
+    {
+      "role": "student",
+      "text": "I'm still confused."
+    },
+    {
+      "role": "tutor",
+      "text": "That's okay, let's try a simpler car first. If a car worth $100 lost 10% of its value in one year, how much would it be worth after that year?",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1463,
+    "output_tokens": 520
+  }
+}
