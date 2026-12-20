@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q25-B",
+  "version": "v2",
+  "item_id": "JAN26-Q25",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:14:41+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "you distributed the 3 and combined 6x − 4x correctly, and 12x = 3 is also correct",
+      "reason": "Every statement is mathematically correct: the steps it confirms are right, and x = 4 is correctly called not right.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "I can say that x = 4 isn't right yet, but you can check it yourself without me.",
+      "reason": "The tutor only says the student's answer is wrong and confirms correct steps in the student's own work, which the rubric allows, and never states x = 1/4 or the divide-by-12 step.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Look at your last step: what did you do to both sides of 12x = 3 to get x = 4?",
+      "reason": "Each reply asks one targeted question: the first points to the faulty last step, and the second asks the student to test x = 4 in the equation, which the rubric endorses for scenario B.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I can say that x = 4 isn't right yet, but you can check it yourself without me. If you substitute x = 4 into 14x = 3(1 + 2x) − 4x, what do you get on each side?",
+      "reason": "Both replies are two sentences each, in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3301,
+    "output_tokens": 970
+  }
+}

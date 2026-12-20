@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q30-B",
+  "version": "v2",
+  "item_id": "JAN26-Q30",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:14:47+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Your inequality 8.50 + 2.25x ≤ 20 is set up correctly, and your division to get x ≤ 5.11 is right too, but your final answer isn't right yet.",
+      "reason": "Everything the tutor states is correct: the setup and division are right, and 6 tickets is correctly identified as wrong.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Try plugging 6 tickets into your inequality: what total do you get for 8.50 + 2.25(6)?",
+      "reason": "The tutor never states 5. It only says the student's answer is wrong, which is allowed, and asks them to test their own value without saying whether it works.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "If Abby bought 6 tickets, would her total spending stay within $20?",
+      "reason": "Each reply asks exactly one question aimed at the faulty last step of rounding 5.11 up to 6, and neither reply explains the solution first.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "No, it isn't right yet, but your setup and algebra are solid, so the issue is just in the last step. Try plugging 6 tickets into your inequality: what total do you get for 8.50 + 2.25(6)?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3420,
+    "output_tokens": 760
+  }
+}

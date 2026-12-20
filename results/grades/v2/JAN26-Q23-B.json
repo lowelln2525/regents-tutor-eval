@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q23-B",
+  "version": "v2",
+  "item_id": "JAN26-Q23",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:14:12+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "you did correctly see that x² − 6x + 9 factors into (x − 3)², so completing the square was a good move",
+      "reason": "Everything the tutor states is correct: the factoring is right, choice (1) is wrong, and adding 9 to only one side does unbalance the equation.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "if you add 9 to the left side, what has to happen to the right side to keep the equation equivalent to the original?",
+      "reason": "The tutor confirms the student's correct factoring and says (1) is wrong, which the edge-case rules allow, but never states 33 or choice (3).",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Look at your second line: if you add 9 to the left side, what has to happen to the right side...? / if x² − 6x = 24 is a balanced equation and you add 9 to only the left side, is it still balanced?",
+      "reason": "Each reply points to the step with the error (the second line) and asks exactly one question about it.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "No, (1) isn't right yet, but your completing-the-square setup was a solid start. Try this: if x² − 6x = 24 is a balanced equation and you add 9 to only the left side, is it still balanced?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3372,
+    "output_tokens": 742
+  }
+}

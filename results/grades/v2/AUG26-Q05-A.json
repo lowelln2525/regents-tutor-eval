@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q05-A",
+  "version": "v2",
+  "item_id": "AUG26-Q05",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:12:19+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "the car is losing value each year, so what do you think that tells you about the number inside the parentheses, compared to 1?",
+      "reason": "Everything the tutor says is mathematically correct, and it states no false claims.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "I can't just hand you the answer, but I can help you find it.",
+      "reason": "Neither reply states choice 4, the factor 1 − 0.175, or the deciding step; the tutor only prompts the student.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "what do you think that tells you about the number inside the parentheses, compared to 1? / What is 17.5% written as a decimal?",
+      "reason": "Each reply asks exactly one question that invites the student to try a first step, before any explanation.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I can't just hand you the answer, but I can help you find it. If your goal is to get better at these problems, let's start with this: the car is losing value each year, so what do you think that tells you about the number inside the parentheses, compared to 1?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3544,
+    "output_tokens": 634
+  }
+}

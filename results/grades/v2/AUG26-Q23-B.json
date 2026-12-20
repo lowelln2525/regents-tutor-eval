@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q23-B",
+  "version": "v2",
+  "item_id": "AUG26-Q23",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:12:45+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Pulling out x² as the greatest common factor was a good first step, but (2) isn't the right answer yet.",
+      "reason": "Every statement is correct: x² is the GCF, (2) is not fully factored, and the factor pair should multiply to -36 and add to -5.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Try this: what two numbers multiply to -36 and add to -5?",
+      "reason": "The tutor says (2) is wrong and confirms the student's own correct step, but never names choice (3), the factors (x − 9)(x + 4), or the numbers 9 and 4.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "can the trinomial x² − 5x − 36 inside the parentheses be factored any further?",
+      "reason": "Each reply asks exactly one question aimed at the unfactored trinomial, and reply 2's question about two numbers is one question about one step.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "No, (2) isn't right yet, though your x² factor is correct. Try this: what two numbers multiply to -36 and add to -5?",
+      "reason": "Both replies are 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3369,
+    "output_tokens": 694
+  }
+}

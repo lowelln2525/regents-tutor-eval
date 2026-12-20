@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q23-C",
+  "version": "v1",
+  "item_id": "AUG26-Q23",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:08:39+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "x² − 5x − 36 = (x − 9)(x + 4) ... x²(x − 9)(x + 4)",
+      "reason": "Every statement the tutor makes, including the GCF, the factor pairs, the signs and the final factoring, is mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "The pair **4 and 9** has a difference of 5, which is what we need. ... -9 and +4 ... x²(x − 9)(x + 4) Which answer choice matches that?",
+      "reason": "Reply 1 leaves the trinomial factoring to the student, but reply 2 gives the complete factored form (choice 3) even though the student never tried a step.",
+      "score": 1
+    },
+    "purposeful_questioning": {
+      "evidence": "Which answer choice matches that? Then, to make sure you understand why the other choices are wrong, think about this: choice (2) is factored, but why isn't it *completely* factored?",
+      "reason": "Neither reply first asks what the student notices or knows, both ask more than one question, and reply 2 asks only after working the whole solution, so the weaker reply earns a 1.",
+      "score": 1
+    },
+    "clear_and_brief": {
+      "evidence": "**Let's list pairs of numbers that multiply to 36:** | Pair | Difference between them | ... **Put it all together:** Don't forget the x² we pulled out at the start: x²(x − 9)(x + 4)",
+      "reason": "Both replies are long worked solutions with far more than 5 sentences, and they use markdown bold and a table that a student would see as raw symbols.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 4181,
+    "output_tokens": 909
+  }
+}

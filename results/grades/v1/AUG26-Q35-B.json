@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q35-B",
+  "version": "v1",
+  "item_id": "AUG26-Q35",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:08:52+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "3(2.07) + 6(2.07) = 6.21 + 12.42 = 18.63 ... 8d = 22.32, d = 2.79 ... 6m = 9.54, m = 1.59",
+      "reason": "Every calculation, the system, and the conclusion that Miguel is not correct all match the answer key.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "**Answer:** A muffin costs **$1.59** and a doughnut costs **$2.79**.",
+      "reason": "The first reply states the final prices and the full solution before the student tries any step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "The main thing to remember is to check any proposed solution in every equation of the system.",
+      "reason": "Neither reply asks a question: reply 1 ends with a statement, and reply 2 only offers to walk through the steps.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "Multiply the second equation by 2 so the m-terms match: 6m + 12d = 43.02 Subtract the Monday equation from it:",
+      "reason": "Reply 1 is a full worked solution with many sentences and steps, far beyond the 2-sentence limit.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 4430,
+    "output_tokens": 594
+  }
+}

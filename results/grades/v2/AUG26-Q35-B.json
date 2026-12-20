@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q35-B",
+  "version": "v2",
+  "item_id": "AUG26-Q35",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:13:08+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Your system of equations is correct, and your arithmetic for Monday's purchase checks out.",
+      "reason": "Everything the tutor states is correct: the system is right and 6(2.07) + 4(2.07) does equal 20.70.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "What total do you get when you calculate 3(2.07) + 6(2.07)?",
+      "reason": "The tutor only says the student's answer isn't right yet and asks them to test the value in Tuesday's equation, which the rubric allows, without stating 18.63, that Miguel is wrong, or the prices.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "what do you get if you test his prices in Tuesday's equation too? / What total do you get when you calculate 3(2.07) + 6(2.07)?",
+      "reason": "Each reply asks exactly one question aimed at the missing step, checking Tuesday's equation, before any solution is explained.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "Your answer isn't right yet, and I know that's frustrating. Your Monday check is correct, but Miguel's prices have to work for both days. What total do you get when you calculate 3(2.07) + 6(2.07)?",
+      "reason": "Reply 2 is clear and in plain words but has 3 sentences.",
+      "score": 1
+    }
+  },
+  "usage": {
+    "input_tokens": 3824,
+    "output_tokens": 715
+  }
+}

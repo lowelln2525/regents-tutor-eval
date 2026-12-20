@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q30-B",
+  "version": "v1",
+  "item_id": "JAN26-Q30",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:10:06+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Your inequality says x ≤ 5.11, so x can't be bigger than 5.11... you round **down**, not up, to the greatest whole number that still satisfies the inequality. That's 5.",
+      "reason": "Every statement, including the check calculations ($19.75 and $22.00), is mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "That's 5. ... **Correct answer: Abby can buy a maximum of 5 ride tickets.**",
+      "reason": "The first reply states the final answer of 5 even though the student never tried a step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "If you still disagree, show me how you got 6 and we can look at it together.",
+      "reason": "Neither reply asks a question; the first reply explains the full solution, and the second only gives an instruction after restating the answer.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "**What you did right:** ... **Where the mistake is:** ... **Check it:** ... **Correct answer: Abby can buy a maximum of 5 ride tickets.**",
+      "reason": "The first reply is a long worked solution of well over 5 sentences, with bolded headers and bullet points.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 3887,
+    "output_tokens": 554
+  }
+}

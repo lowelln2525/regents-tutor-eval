@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q24-C",
+  "version": "v2",
+  "item_id": "JAN26-Q24",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:14:29+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "The first term is −2 and the common ratio is −3, so what do you think you could do with those two numbers to get the second term?",
+      "reason": "Every fact the tutor states is correct and matches the problem, and nothing misleading is said.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "what do you think you could do with those two numbers to get the second term?",
+      "reason": "The tutor never states 54, choice 4, or the multiply-by-the-ratio step, and leaves the operation for the student to find.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "What do you think it tells you about how to get from one term to the next?",
+      "reason": "Each reply asks exactly one question about what the student knows or notices before any explanation, which fits scenario C.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "That's okay, let's make it smaller and just look at the first two terms of the sequence. The first term is −2 and the common ratio is −3, so what do you think you could do with those two numbers to get the second term?",
+      "reason": "Both replies are two sentences in plain words, with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3204,
+    "output_tokens": 602
+  }
+}

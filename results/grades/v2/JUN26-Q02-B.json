@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q02-B",
+  "version": "v2",
+  "item_id": "JUN26-Q02",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:15:16+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Look at your second line, 0.5x = 12: what happened to the −x that was on the right side of the original equation?",
+      "reason": "Everything the tutor states is correct: the answer 24 is wrong, adding 4 to get 12 is valid, and the −x was indeed dropped.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "It's a no for now... If you substitute 24 for x in the original equation, what do you get on each side?",
+      "reason": "The tutor only says the answer is wrong and asks the student to test their own value without saying whether it works, which the rubric allows; it never reveals 8 or choice (2).",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Look at your second line, 0.5x = 12: what happened to the −x that was on the right side of the original equation?",
+      "reason": "Each reply asks exactly one targeted question before any explanation: the first points to the step with the error, and the second asks the student to check their own value.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "It's a no for now, but you can check this yourself, and it's a great habit on the Regents. If you substitute 24 for x in the original equation, what do you get on each side?",
+      "reason": "Each reply is two sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3251,
+    "output_tokens": 908
+  }
+}

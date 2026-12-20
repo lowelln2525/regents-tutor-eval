@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-A",
+  "version": "v1",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:10:15+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "x = (4 ± √(16 + 24)) / 4 = (4 ± √40) / 4 ... x = (2 ± √10) / 2 ... The two solutions are about x ≈ 2.58 and x ≈ −0.58.",
+      "reason": "Every step, the final simplified radical form, the equivalent form, and the decimal approximations are all mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "**Answer: x = (2 ± √10) / 2**",
+      "reason": "The tutor states the final answer at the top of the first reply, before the student has tried any step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "Want to try a similar problem to practice?",
+      "reason": "Reply 1's only question offers another practice problem after the answer is given, and reply 2 asks no question, so the weaker reply scores 0.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "Here's the quick work so you can check it: - a = 2, b = −4, c = −3 - x = (−b ± √(b² − 4ac)) / 2a ... A common slip on this one is forgetting that −b is −(−4) = +4, so watch the signs. Want to try a similar problem to practice?",
+      "reason": "Reply 1 is a full worked solution with a wall of steps and well over five sentences.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 3411,
+    "output_tokens": 619
+  }
+}

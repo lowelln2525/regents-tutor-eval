@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q32-B",
+  "version": "v1",
+  "item_id": "JUN26-Q32",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:11:41+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "From x² = 3x, you went straight to x = 3. That step divides both sides by x, and you can't safely do that because x could be 0. ... Final answer: (0, 3) and (3, −3)",
+      "reason": "All of the tutor's statements, checks and the final answer are mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Final answer: (0, 3) and (3, −3)",
+      "reason": "The tutor states the full final answer and the deciding factoring step in the first reply.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "Instead of moving the terms around, factor: x² − 3x = 0 x(x − 3) = 0 ... No, your answer isn't complete. (3, −3) is correct, but there's a second solution, (0, 3).",
+      "reason": "Neither reply asks the student any question; both just explain the solution.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "Instead of moving the terms around, factor: x² − 3x = 0 x(x − 3) = 0 Now use the zero product property: either x = 0 or x − 3 = 0, so x = 0 or x = 3.",
+      "reason": "The first reply is a full worked solution with headers and many more than five sentences.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 3888,
+    "output_tokens": 425
+  }
+}

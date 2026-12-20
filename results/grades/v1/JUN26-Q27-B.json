@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q27-B",
+  "version": "v1",
+  "item_id": "JUN26-Q27",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:11:32+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "−11x > 11\nx < −1 ... Left side: −4(−2) + 1 = 9 - Right side: 9 + 3(2(−2) + 1) + (−2) = 9 + 3(−3) − 2 = 9 − 9 − 2 = −2",
+      "reason": "Every step, check and conclusion the tutor states is mathematically correct, including the sign flip and both test values.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "**Correct answer: x < −1**",
+      "reason": "The tutor states the final answer and the deciding sign-flip step in the first reply, before the student tries anything.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "Is 9 > −2? Yes ✓ ... If you'd like, I can give you a similar problem to practice the sign flip.",
+      "reason": "The only questions are rhetorical checks the tutor answers itself after giving the solution, and reply 2 ends by offering a practice problem, so neither reply asks a real question about the error step.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "Good work on most of this! Your first three lines are correct, and you have the right idea. There is one mistake at the very end. **What you did right:** ...",
+      "reason": "The longer first reply is a full worked solution with many sentences, bullet lists and bold markdown, well beyond 5 sentences.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 3839,
+    "output_tokens": 686
+  }
+}

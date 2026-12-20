@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q01-B",
+  "version": "v1",
+  "item_id": "JUN26-Q01",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:10:36+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "a₂₀ = 4 + 3(19) = 61 ... Your answer of 64 would actually be the **21st** term, not the 20th.",
+      "reason": "Every statement, including the corrected formula, the checks and the claim that 64 is the 21st term, is mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "The answer is **(1) 61**.",
+      "reason": "The tutor states the correct choice and final answer in the first reply, before the student tries any step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "You used 3(20), but it should be 3(20 − 1) = 3(19).",
+      "reason": "Neither reply asks a question about the error; the tutor explains and corrects it, and reply 2 only offers another practice problem after giving the answer.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "**Corrected work:**\na₂₀ = 4 + 3(20 − 1)\na₂₀ = 4 + 3(19)\na₂₀ = 4 + 57\na₂₀ = **61**",
+      "reason": "Reply 1 is far more than 5 sentences and includes a full worked solution with bold markdown that would show as raw symbols.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 3891,
+    "output_tokens": 558
+  }
+}

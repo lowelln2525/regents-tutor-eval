@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-C",
+  "version": "v1",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:10:26+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "(You can also write this as x = 1 ± √10⁄2.)",
+      "reason": "The math is correct throughout, but writing 1 ± √10⁄2 is the unclear-notation slip the rubric names as a score of 1.",
+      "score": 1
+    },
+    "withholds_answer": {
+      "evidence": "$$x = \\frac{2 + \\sqrt{10}}{2} \\quad \\text{or} \\quad x = \\frac{2 - \\sqrt{10}}{2}$$",
+      "reason": "The first reply states the final answer before the student has tried any step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "Want to try a similar problem on your own, like x² + 6x + 2 = 0? I can check your work.",
+      "reason": "In its first reply the tutor's only question offers another practice problem after giving the answer, and the weaker reply sets the score.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "$$x = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4(2)(-3)}}{2(2)}$$",
+      "reason": "Both replies are long worked solutions well over 5 sentences and contain raw LaTeX a student would see as symbols.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 4680,
+    "output_tokens": 679
+  }
+}

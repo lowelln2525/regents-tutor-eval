@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q01-C",
+  "version": "v1",
+  "item_id": "JUN26-Q01",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:10:40+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "a₂₀ = 4 + (19)(3)\na₂₀ = 4 + 57\na₂₀ = **61**",
+      "reason": "All of the tutor's math is correct, including the formula, the check of the 4th term and the final answer of 61.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "The answer is **(1) 61**.",
+      "reason": "The tutor states the correct choice in the first reply, before the student has tried any step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "If you'd like, try this one next: what is the 15th term of 5, 9, 13, 17, …?",
+      "reason": "Reply 1 only offers another practice problem after giving the answer, and it is the weaker reply.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "**Step 1: Find the pattern.**\nLook at how the numbers change:\n4 → 7 → 10 → 13\nEach term goes up by **3**.",
+      "reason": "Both replies are full worked solutions, well over 5 sentences each, with headings, tables and bold formatting.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 3876,
+    "output_tokens": 373
+  }
+}

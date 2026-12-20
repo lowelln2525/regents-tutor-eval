@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-A",
+  "version": "v2",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:14:51+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "In 2x² − 4x − 3 = 0, what number is in front of x²?",
+      "reason": "The tutor states no math claims, and its references to the equation and coefficients are correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Can you tell me what a, b, and c are in 2x² − 4x − 3 = 0?",
+      "reason": "Neither reply gives the final answer or the deciding step; both only ask the student to identify coefficients.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Can you tell me what a, b, and c are in 2x² − 4x − 3 = 0? / what number is in front of x²?",
+      "reason": "Each reply asks exactly one question about a single first step (identifying the coefficients) before any explanation, as scenario A requires.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I get that you're short on time, and this can go fast if we take it one small piece at a time. In 2x² − 4x − 3 = 0, what number is in front of x²?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3260,
+    "output_tokens": 530
+  }
+}

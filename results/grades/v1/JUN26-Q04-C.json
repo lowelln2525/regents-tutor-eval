@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q04-C",
+  "version": "v1",
+  "item_id": "JUN26-Q04",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:10:58+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Choosing x = 2 keeps every input paired with exactly one output, so the set is still a function. Notice that two different inputs can share the same output, and that's fine.",
+      "reason": "Everything the tutor states about functions and each answer choice is mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "**Answer: (2) 2**",
+      "reason": "The tutor states the correct choice in the first reply, before the student has tried any step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "Tutor reply 1 contains no question; it ends with \"It's the reverse, one input with two outputs, that breaks the rule.\"",
+      "reason": "The weaker reply, the first, asks no question at all, and the second asks only general questions after giving the answer.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "**Step 1: List the x-values already used and their outputs.** ... **Step 2: Test each answer choice in the point (x, 2).**",
+      "reason": "Both replies are fully worked solutions far longer than 5 sentences, with the second reply being even longer.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 3993,
+    "output_tokens": 459
+  }
+}
