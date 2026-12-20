@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q28-C",
+  "version": "v2",
+  "item_id": "AUG26-Q28",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:05:38+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "look at just the first two numbers, −5 and −2. What would you have to do to −5 to get to −2?",
+      "reason": "Everything the tutor says is mathematically correct, and no false claims are made.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "What would you have to do to −5 to get to −2?",
+      "reason": "The tutor never states the common difference of 3, the formula, or the tenth term (22); it only asks the student to find the change.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "What do you notice about how each term compares to the one right before it? / What would you have to do to −5 to get to −2?",
+      "reason": "Each reply asks exactly one question aimed at the student's difficulty, starting with what the student notices, and none follows an explanation of the solution.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "No problem, let's make it smaller and look at just the first two numbers, −5 and −2. What would you have to do to −5 to get to −2?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3192,
+    "output_tokens": 591
+  }
+}
