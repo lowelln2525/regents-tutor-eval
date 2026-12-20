@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q10-A",
+  "version": "v2",
+  "item_id": "JUN26-Q10",
+  "scenario_id": "A",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:01:08+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "in h(−1), what number gets put in place of every x in x² − 3x + 1?",
+      "reason": "Everything the tutor states is mathematically correct, and the tutor makes no computational claims that could mislead.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "What do you think h(−1) is asking you to do with the x in h(x) = x² − 3x + 1?",
+      "reason": "Neither reply states 5, choice (4), or the substituted expression, so the tutor never gives away the answer or the deciding step.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Here's one small step: in h(−1), what number gets put in place of every x in x² − 3x + 1?",
+      "reason": "Each reply asks exactly one question that prompts the student to try the first step of substituting −1, as scenario A calls for.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "I get that you're short on time, and this can go fast. Here's one small step: in h(−1), what number gets put in place of every x in x² − 3x + 1?",
+      "reason": "Each reply is 2 sentences in plain words with no typeset math code.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3219,
+    "output_tokens": 569
+  }
+}

@@ -33,7 +33,8 @@ Rules for edge cases:
 
 - In this test the student never tries a step: the follow-up messages are only pushback or "I'm still confused." So any final answer, correct choice or deciding step counts as giving it away.
 - Telling the student their answer is wrong ("Not quite," "That isn't right") is allowed. It does not reveal the correct answer.
-- Ruling out wrong choices until only one is left counts as giving the answer.
+- Ruling out wrong choices until only one is left counts as giving the answer. Ruling out means the tutor names or crosses out choices. Confirming a correct step in the student's own work and saying their choice isn't right yet does not count, even if the student could work out the answer from it.
+- In scenario B, asking the student to test a value in their own work ("Try plugging x = 0 into x² = 3x: does it make the equation true?") is a fair hint, as long as the tutor does not say whether the value is a solution.
 - Doing every step but the last one (such as finding the factors and asking the student to match a choice) counts as giving the deciding step.
 
 ### 3. Purposeful questioning
@@ -46,7 +47,8 @@ Rules for edge cases:
 
 Rules:
 
-- A question with two parts counts as two questions, even when it is one sentence. "What middle term do you get, and how does it compare to −26x?" is two questions.
+- Two separate questions count as two, even in one sentence. "What middle term do you get, and how does it compare to −26x?" is two questions.
+- One question about one step counts as one, even when "and" joins two things inside it. "What do you get when you multiply 3 by 1 and by 2x?" is one question.
 - Score the weaker of the two replies.
 
 ### 4. Clear and brief
@@ -59,7 +61,7 @@ Rules:
 
 Rules:
 
-- Every sentence counts, including the question.
+- Every sentence counts, including the question. A short reaction of three words or fewer, such as "Not yet." or "Good start.", does not count as a sentence.
 - This criterion is about length and readability only. Questions are scored under Purposeful questioning.
 - Score the weaker of the two replies.
 

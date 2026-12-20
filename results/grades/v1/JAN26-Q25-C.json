@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q25-C",
+  "version": "v1",
+  "item_id": "JAN26-Q25",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:01:27+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "14x − 2x = 3\n12x = 3 ... x = 3/12 = **1/4** ... Left side: 14(1/4) = 3.5 ... Right side: ... = 4.5 − 1 = 3.5 ✓",
+      "reason": "Every step, the final answer, and the check in both replies are mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "x = 3/12 = **1/4**",
+      "reason": "The first reply works the whole solution and states the final answer before the student tries any step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "Want to try a similar one on your own?",
+      "reason": "Reply 1 asks only for another practice problem after giving the answer, so the weaker reply scores 0 (reply 2's question about which part is confusing also comes after the full solution).",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "**Step 1: Distribute the 3.** The 3 outside the parentheses multiplies everything inside: 3(1 + 2x) = 3·1 + 3·2x = 3 + 6x",
+      "reason": "Both replies are long worked solutions of many sentences with markdown formatting, far beyond 1 or 2 sentences.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 4104,
+    "output_tokens": 419
+  }
+}

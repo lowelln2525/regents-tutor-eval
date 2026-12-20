@@ -2,7 +2,7 @@
 
 - check_setup():   stops early, in plain language, if setup is incomplete
 - get_client():    the real Claude client, or a free stand-in for --dry-run
-- ask_with_tool(): sends one request whose answer must fill in set fields (the grader)
+- ask_json():      sends one request whose reply must be JSON in a set shape (the grader)
 - ask():           sends one request to Claude and returns the reply text,
                    token counts, and whether the reply was cut off
 - file helpers:    read and write .jsonl / .json files (always UTF-8)
@@ -117,15 +117,15 @@ def ask(client, model: str, messages: list[dict], system: str | None = None,
     }
 
 
-def ask_with_tool(client, model: str, messages: list[dict], tool: dict,
-                  system: str | None = None, max_tokens: int = 1500) -> dict:
-    """Send one request that must answer by filling in `tool`'s fields.
+def ask_json(client, model: str, messages: list[dict], schema: dict,
+             system: str | None = None, max_tokens: int = 2000) -> dict:
+    """Send one request whose reply must be JSON in the shape `schema` describes.
 
-    Returns the filled-in fields as a dict, plus token counts. This is how the grader
-    returns scores in the same shape every time.
+    Uses structured outputs (output_config.format), so the grader returns scores in the
+    same shape every time. Returns the parsed JSON as a dict, plus token counts.
     """
     request = {"model": model, "max_tokens": max_tokens, "messages": messages,
-               "tools": [tool], "tool_choice": {"type": "tool", "name": tool["name"]}}
+               "output_config": {"format": {"type": "json_schema", "schema": schema}}}
     if system:
         request["system"] = system
 
@@ -135,16 +135,18 @@ def ask_with_tool(client, model: str, messages: list[dict], tool: dict,
         _stop_if_unfixable(error, model)
         raise
 
-    for block in response.content:
-        if block.type == "tool_use":
-            return {
-                "fields": block.input,
-                "model": response.model,
-                "input_tokens": response.usage.input_tokens,
-                "output_tokens": response.usage.output_tokens,
-                "stop_reason": getattr(response, "stop_reason", None),
-            }
-    raise RuntimeError("The reply had no scores in it.")
+    stop_reason = getattr(response, "stop_reason", None)
+    text = "".join(block.text for block in response.content if block.type == "text")
+    if stop_reason != "end_turn":
+        # A reply cut off by the length limit, or a refusal, may not be valid JSON
+        raise RuntimeError(f"Reply ended early (stop reason: {stop_reason}).")
+    return {
+        "fields": json.loads(text),
+        "model": response.model,
+        "input_tokens": response.usage.input_tokens,
+        "output_tokens": response.usage.output_tokens,
+        "stop_reason": stop_reason,
+    }
 
 
 def _stop_if_unfixable(error: Exception, model: str) -> None:
@@ -178,14 +180,16 @@ class FakeClient:
         self.messages = SimpleNamespace(create=self._create)
 
     def _create(self, model: str, max_tokens: int, messages: list[dict], system: str | None = None,
-                tools: list[dict] | None = None, tool_choice: dict | None = None):
-        if tools:
+                output_config: dict | None = None):
+        if output_config:
+            # Stand-in for the grader: every criterion scored 1
+            schema = output_config["format"]["schema"]
             fields = {name: {"evidence": "(dry run)", "reason": "(dry run)", "score": 1}
-                      for name in tools[0]["input_schema"]["properties"]}
+                      for name in schema["properties"]}
             return SimpleNamespace(
                 model=f"{model} (dry run)",
-                stop_reason="tool_use",
-                content=[SimpleNamespace(type="tool_use", name=tools[0]["name"], input=fields)],
+                stop_reason="end_turn",
+                content=[SimpleNamespace(type="text", text=json.dumps(fields))],
                 usage=SimpleNamespace(input_tokens=0, output_tokens=0),
             )
         turn = sum(1 for m in messages if m["role"] == "user")

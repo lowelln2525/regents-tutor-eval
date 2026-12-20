@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q23-B",
+  "version": "v1",
+  "item_id": "JAN26-Q23",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:00:14+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "x² − 6x + 9 = 24 + 9\n(x − 3)² = 33 ... Expanding (x − 3)² = 24 gives x² − 6x + 9 = 24, which means x² − 6x = 15, not 24.",
+      "reason": "Every step and check the tutor states is mathematically correct.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "**The correct answer is (3).**",
+      "reason": "The tutor states the correct choice and the full deciding step in the first reply, even though the student never tried a step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "No, (1) isn't right. Your setup was good... **Tip:** Whenever you complete the square, whatever you add to one side must also be added to the other.",
+      "reason": "Neither reply asks the student any question about the step with the error, and the closing line of reply 2 is only an invitation to check after the answer was given.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "Half of −6 is −3, and (−3)² = 9. Add 9 to **both** sides: x² − 6x + 9 = 24 + 9 (x − 3)² = 33 **The correct answer is (3).**",
+      "reason": "Reply 1 is a full worked solution with well over five sentences, plus bold headers and a check section.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 3732,
+    "output_tokens": 445
+  }
+}

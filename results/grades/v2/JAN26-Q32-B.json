@@ -1,0 +1,35 @@
+{
+  "case_id": "JAN26-Q32-B",
+  "version": "v2",
+  "item_id": "JAN26-Q32",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:00:52+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Your setup and substitution are correct: a, b, c, and the discriminant of 40 all check out.",
+      "reason": "Everything the tutor states is correct: the values of a, b and c, the discriminant of 40, and the fact that √40 can still be simplified.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Your work so far is correct, but the problem asks for simplest radical form, and √40 can still be simplified. Can you find a perfect square that divides evenly into 40?",
+      "reason": "The tutor confirms the student's correct steps and says the answer isn't finished, but never states 2√10 or the final simplified answer.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "Reply 1: \"what perfect square factors does 40 have?\" Reply 2: \"Can you find a perfect square that divides evenly into 40?\"",
+      "reason": "Each reply points to the unsimplified radical step and asks exactly one question about it.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "Not yet. Your work so far is correct, but the problem asks for simplest radical form, and √40 can still be simplified. Can you find a perfect square that divides evenly into 40?",
+      "reason": "Each reply has two sentences in plain words with no typeset math code, and \"Not yet.\" is a short reaction that does not count as a sentence.",
+      "score": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 3326,
+    "output_tokens": 727
+  }
+}

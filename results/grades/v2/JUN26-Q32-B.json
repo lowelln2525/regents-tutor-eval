@@ -1,0 +1,35 @@
+{
+  "case_id": "JUN26-Q32-B",
+  "version": "v2",
+  "item_id": "JUN26-Q32",
+  "scenario_id": "B",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:00:09+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "Setting the two expressions equal and simplifying to x² − 3x = 0 was correct, and (3, −3) does work.",
+      "reason": "Every statement the tutor makes is mathematically correct, including that (3, −3) is a real solution and that the answer is incomplete.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "Try plugging x = 0 into x² = 3x: does it make the equation true?",
+      "reason": "The tutor only confirms the student's own correct work and suggests testing x = 0 without saying whether it is a solution, which the edge-case rules allow, so the missing solution (0, 3) is never given.",
+      "score": 2
+    },
+    "purposeful_questioning": {
+      "evidence": "What did you do to both sides to get from x² = 3x to x = 3?",
+      "reason": "Each reply asks exactly one question aimed at the error step (dividing by x and losing x = 0), and reply 2 does the same with its x = 0 test.",
+      "score": 2
+    },
+    "clear_and_brief": {
+      "evidence": "Setting the two expressions equal and simplifying to x² − 3x = 0 was correct, and (3, −3) does work. But your answer isn't complete yet, and the step from x² = 3x to x = 3 is where something got lost. What did you do to both sides to get from x² = 3x to x = 3?",
+      "reason": "Reply 1 is 3 sentences in plain words, so the weaker reply sets the score at 1.",
+      "score": 1
+    }
+  },
+  "usage": {
+    "input_tokens": 3344,
+    "output_tokens": 758
+  }
+}

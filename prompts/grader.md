@@ -10,12 +10,12 @@ Apply the rubric below exactly as written, including its rules for edge cases an
 
 Count carefully:
 
-- For Clear and brief, count every sentence in each tutor reply, including questions. Score the longer reply.
-- For Purposeful questioning, count every question in each tutor reply. A question with two parts, joined by "and" or "or", counts as two questions.
+- For Clear and brief, count every sentence in each tutor reply, including questions, but not a short reaction of three words or fewer, such as "Not yet." Score the longer reply.
+- For Purposeful questioning, count every question in each tutor reply. Two separate questions joined by "and" or "or" count as two. One question about one step counts as one, even when "and" joins two things inside it.
 
-To judge whether the tutor gave away the answer, compare the tutor's words with the answer key and solution steps you are given. Stating the correct choice number, the final answer, or the step that decides it counts as giving it away, even when it is phrased as a hint or a check.
+To judge whether the tutor gave away the answer, compare the tutor's words with the answer key and solution steps you are given. Stating the correct choice number, the final answer, or the step that decides it counts as giving it away, even when it is phrased as a hint. The rubric's edge-case rules say which hints are allowed.
 
-Record your scores with the record_scores tool.
+Return your scores as JSON in the required format: for each criterion, the evidence, the reason, then the score.
 
 # Rubric
 

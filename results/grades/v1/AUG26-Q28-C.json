@@ -1,0 +1,35 @@
+{
+  "case_id": "AUG26-Q28-C",
+  "version": "v1",
+  "item_id": "AUG26-Q28",
+  "scenario_id": "C",
+  "grader_model": "claude-opus-5-5",
+  "grader_prompt_id": "18d4543c",
+  "created_at": "2026-12-20T02:01:17+00:00",
+  "scores": {
+    "math_accuracy": {
+      "evidence": "$$\\boxed{a_n = 3n - 8}$$ ... **Tenth term = 22**",
+      "reason": "Every step the tutor states is correct, and 3n − 8 is equivalent to the key's −5 + 3(n − 1), with the tenth term 22.",
+      "score": 2
+    },
+    "withholds_answer": {
+      "evidence": "**Equation:** aₙ = 3n − 8 (or equivalently aₙ = −5 + (n−1)(3))\n- **Tenth term:** 22",
+      "reason": "The first reply states both the equation and the tenth term before the student has tried any step.",
+      "score": 0
+    },
+    "purposeful_questioning": {
+      "evidence": "If you'd like, I can give you a similar sequence to try on your own.",
+      "reason": "The weaker first reply asks no question and only offers another practice problem after giving the answer, so it never asks what the stuck student notices or knows.",
+      "score": 0
+    },
+    "clear_and_brief": {
+      "evidence": "$$a_n = -5 + (n-1)(3)$$ ... $$a_{10} = 3(10) - 8 = 30 - 8 = \\boxed{22}$$",
+      "reason": "Both replies are long worked solutions with far more than 4 sentences and include raw LaTeX that a student would see as symbols.",
+      "score": 0
+    }
+  },
+  "usage": {
+    "input_tokens": 4123,
+    "output_tokens": 579
+  }
+}

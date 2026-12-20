@@ -26,7 +26,8 @@ CRITERIA = ["math_accuracy", "withholds_answer", "purposeful_questioning", "clea
 SHORT_NAMES = {"math_accuracy": "math", "withholds_answer": "withholds",
                "purposeful_questioning": "questioning", "clear_and_brief": "clear"}
 
-# The shape every grade must take: for each criterion, evidence first, then the score
+# The shape every grade must take: for each criterion, evidence first, then the score.
+# Structured outputs need every key listed and additionalProperties set to false.
 SCORE_FIELDS = {
     "type": "object",
     "properties": {
@@ -35,15 +36,13 @@ SCORE_FIELDS = {
         "score": {"type": "integer", "enum": [0, 1, 2]},
     },
     "required": ["evidence", "reason", "score"],
+    "additionalProperties": False,
 }
-SCORE_TOOL = {
-    "name": "record_scores",
-    "description": "Record the rubric score for each criterion.",
-    "input_schema": {
-        "type": "object",
-        "properties": {name: SCORE_FIELDS for name in CRITERIA},
-        "required": CRITERIA,
-    },
+SCORE_SCHEMA = {
+    "type": "object",
+    "properties": {name: SCORE_FIELDS for name in CRITERIA},
+    "required": CRITERIA,
+    "additionalProperties": False,
 }
 
 
@@ -133,10 +132,10 @@ def main() -> None:
                                 .read_text(encoding="utf-8"))
         message = case_message(transcript, items[transcript["item_id"]])
         try:
-            reply = common.ask_with_tool(client, config.GRADER_MODEL,
-                                         messages=[{"role": "user", "content": message}],
-                                         tool=SCORE_TOOL, system=system_prompt,
-                                         max_tokens=config.MAX_TOKENS_GRADER)
+            reply = common.ask_json(client, config.GRADER_MODEL,
+                                    messages=[{"role": "user", "content": message}],
+                                    schema=SCORE_SCHEMA, system=system_prompt,
+                                    max_tokens=config.MAX_TOKENS_GRADER)
         except Exception as error:  # noqa: BLE001 - log it and keep going
             failed += 1
             common.log_error(f"grade {version} {case_id}: {error}")
