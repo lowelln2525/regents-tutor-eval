@@ -13,7 +13,7 @@ CHECK_MODEL = "claude-sonnet-5-5"   # solves each item cold in check_items.py
 
 # Longest reply allowed from each model, in tokens (about 3/4 of a word each)
 MAX_TOKENS_TUTOR = 2000  # raised from 600: long replies were cut off mid-sentence
-MAX_TOKENS_GRADER = 1500
+MAX_TOKENS_GRADER = 2000  # room for evidence and a reason on all 4 criteria
 MAX_TOKENS_CHECK = 1500
 
 # --- Prices, for the cost estimate each script prints -------------------------
@@ -34,6 +34,12 @@ ITEMS_FILE = DATA_DIR / "items.jsonl"
 SCENARIOS_FILE = DATA_DIR / "scenarios.jsonl"
 CASES_FILE = DATA_DIR / "cases.jsonl"
 TRANSCRIPTS_DIR = RESULTS_DIR / "transcripts"
+GOLD_DIR = REPO_ROOT / "gold"
+GRADES_DIR = RESULTS_DIR / "grades"
+GRADER_PROMPT_FILE = PROMPTS_DIR / "grader.md"
+RUBRIC_FILE = REPO_ROOT / "rubric.md"
+CALIBRATION_LOG = REPO_ROOT / "calibration_log.md"
+AGREEMENT_TARGET = 0.80  # the grader should match your hand scores at least this often
 ERROR_LOG = RESULTS_DIR / "errors.log"
 
 # The Anthropic Python SDK needs Python 3.10 or newer

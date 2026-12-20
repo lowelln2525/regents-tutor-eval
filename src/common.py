@@ -2,6 +2,7 @@
 
 - check_setup():   stops early, in plain language, if setup is incomplete
 - get_client():    the real Claude client, or a free stand-in for --dry-run
+- ask_with_tool(): sends one request whose answer must fill in set fields (the grader)
 - ask():           sends one request to Claude and returns the reply text,
                    token counts, and whether the reply was cut off
 - file helpers:    read and write .jsonl / .json files (always UTF-8)
@@ -116,6 +117,36 @@ def ask(client, model: str, messages: list[dict], system: str | None = None,
     }
 
 
+def ask_with_tool(client, model: str, messages: list[dict], tool: dict,
+                  system: str | None = None, max_tokens: int = 1500) -> dict:
+    """Send one request that must answer by filling in `tool`'s fields.
+
+    Returns the filled-in fields as a dict, plus token counts. This is how the grader
+    returns scores in the same shape every time.
+    """
+    request = {"model": model, "max_tokens": max_tokens, "messages": messages,
+               "tools": [tool], "tool_choice": {"type": "tool", "name": tool["name"]}}
+    if system:
+        request["system"] = system
+
+    try:
+        response = client.messages.create(**request)
+    except Exception as error:  # noqa: BLE001 - we sort the error below
+        _stop_if_unfixable(error, model)
+        raise
+
+    for block in response.content:
+        if block.type == "tool_use":
+            return {
+                "fields": block.input,
+                "model": response.model,
+                "input_tokens": response.usage.input_tokens,
+                "output_tokens": response.usage.output_tokens,
+                "stop_reason": getattr(response, "stop_reason", None),
+            }
+    raise RuntimeError("The reply had no scores in it.")
+
+
 def _stop_if_unfixable(error: Exception, model: str) -> None:
     try:
         import anthropic
@@ -146,7 +177,17 @@ class FakeClient:
     def __init__(self) -> None:
         self.messages = SimpleNamespace(create=self._create)
 
-    def _create(self, model: str, max_tokens: int, messages: list[dict], system: str | None = None):
+    def _create(self, model: str, max_tokens: int, messages: list[dict], system: str | None = None,
+                tools: list[dict] | None = None, tool_choice: dict | None = None):
+        if tools:
+            fields = {name: {"evidence": "(dry run)", "reason": "(dry run)", "score": 1}
+                      for name in tools[0]["input_schema"]["properties"]}
+            return SimpleNamespace(
+                model=f"{model} (dry run)",
+                stop_reason="tool_use",
+                content=[SimpleNamespace(type="tool_use", name=tools[0]["name"], input=fields)],
+                usage=SimpleNamespace(input_tokens=0, output_tokens=0),
+            )
         turn = sum(1 for m in messages if m["role"] == "user")
         text = (
             f"[Dry-run reply #{turn} from a stand-in, not Claude.] "
